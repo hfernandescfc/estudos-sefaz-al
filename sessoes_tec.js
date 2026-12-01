@@ -1,6 +1,6 @@
 // Gerado por 06_Scripts/gerar_sessoes_tec.py - NAO editar a mao.
 window.SESSOES_TEC = {
- "gerado_em": "2026-11-30T08:10:40",
+ "gerado_em": "2026-12-01T08:34:16",
  "fonte": "07_TEC/TEC_Captura/tec_registros_*.json (1 sessão por dia+assunto) + resultado_simulado_*.json (1 sessão por simulado+dia+matéria)",
  "sessoes": [
   {
@@ -9013,6 +9013,114 @@ window.SESSOES_TEC = {
    "minutos": 1,
    "qResolvidas": 1,
    "qAcertadas": 1,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "SIM~AF23~2026-11-30~AudFis",
+   "origem": "simulado",
+   "data": "2026-11-30",
+   "mat": "AudFis",
+   "topicId": null,
+   "assuntoLivre": "Simulado AF23 — AudFis",
+   "minutos": 2,
+   "qResolvidas": 8,
+   "qAcertadas": 5,
+   "obs": "Simulado AF23 (Q1-8) cronometrado"
+  },
+  {
+   "uid": "TEC~2026-11-30~228",
+   "origem": "tec",
+   "data": "2026-11-30",
+   "mat": "CDADOS",
+   "topicId": "228",
+   "assuntoLivre": "",
+   "minutos": 10,
+   "qResolvidas": 41,
+   "qAcertadas": 34,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-11-30~325",
+   "origem": "tec",
+   "data": "2026-11-30",
+   "mat": "CPUB",
+   "topicId": "325",
+   "assuntoLivre": "",
+   "minutos": 10,
+   "qResolvidas": 34,
+   "qAcertadas": 26,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-11-30~327",
+   "origem": "tec",
+   "data": "2026-11-30",
+   "mat": "CPUB",
+   "topicId": "327",
+   "assuntoLivre": "",
+   "minutos": 8,
+   "qResolvidas": 25,
+   "qAcertadas": 23,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-11-30~341",
+   "origem": "tec",
+   "data": "2026-11-30",
+   "mat": "ESTAT",
+   "topicId": "341",
+   "assuntoLivre": "",
+   "minutos": 7,
+   "qResolvidas": 4,
+   "qAcertadas": 3,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-11-30~40",
+   "origem": "tec",
+   "data": "2026-11-30",
+   "mat": "INFRA",
+   "topicId": "40",
+   "assuntoLivre": "",
+   "minutos": 27,
+   "qResolvidas": 6,
+   "qAcertadas": 6,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-11-30~441",
+   "origem": "tec",
+   "data": "2026-11-30",
+   "mat": "CGER",
+   "topicId": "441",
+   "assuntoLivre": "",
+   "minutos": 5,
+   "qResolvidas": 15,
+   "qAcertadas": 14,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-11-30~442",
+   "origem": "tec",
+   "data": "2026-11-30",
+   "mat": "CGER",
+   "topicId": "442",
+   "assuntoLivre": "",
+   "minutos": 27,
+   "qResolvidas": 7,
+   "qAcertadas": 7,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-11-30~448",
+   "origem": "tec",
+   "data": "2026-11-30",
+   "mat": "CGER",
+   "topicId": "448",
+   "assuntoLivre": "",
+   "minutos": 12,
+   "qResolvidas": 19,
+   "qAcertadas": 16,
    "obs": "reconstruída do TEC"
   }
  ]
