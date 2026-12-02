@@ -1,6 +1,6 @@
 // Gerado por 06_Scripts/gerar_sessoes_tec.py - NAO editar a mao.
 window.SESSOES_TEC = {
- "gerado_em": "2026-12-01T08:34:16",
+ "gerado_em": "2026-12-02T08:17:05",
  "fonte": "07_TEC/TEC_Captura/tec_registros_*.json (1 sessão por dia+assunto) + resultado_simulado_*.json (1 sessão por simulado+dia+matéria)",
  "sessoes": [
   {
@@ -9121,6 +9121,162 @@ window.SESSOES_TEC = {
    "minutos": 12,
    "qResolvidas": 19,
    "qAcertadas": 16,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "SIM~AF24~2026-12-01~AUDFIS",
+   "origem": "simulado",
+   "data": "2026-12-01",
+   "mat": "AUDFIS",
+   "topicId": null,
+   "assuntoLivre": "Simulado AF24 — AUDFIS",
+   "minutos": 5,
+   "qResolvidas": 19,
+   "qAcertadas": 17,
+   "obs": "Simulado AF24 (Q1-19) cronometrado"
+  },
+  {
+   "uid": "TEC~2026-12-01~269",
+   "origem": "tec",
+   "data": "2026-12-01",
+   "mat": "FINPUB",
+   "topicId": "269",
+   "assuntoLivre": "",
+   "minutos": 3,
+   "qResolvidas": 11,
+   "qAcertadas": 7,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-01~272",
+   "origem": "tec",
+   "data": "2026-12-01",
+   "mat": "FINPUB",
+   "topicId": "272",
+   "assuntoLivre": "",
+   "minutos": 2,
+   "qResolvidas": 7,
+   "qAcertadas": 6,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-01~279",
+   "origem": "tec",
+   "data": "2026-12-01",
+   "mat": "FINPUB",
+   "topicId": "279",
+   "assuntoLivre": "",
+   "minutos": 3,
+   "qResolvidas": 8,
+   "qAcertadas": 8,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-01~280",
+   "origem": "tec",
+   "data": "2026-12-01",
+   "mat": "FINPUB",
+   "topicId": "280",
+   "assuntoLivre": "",
+   "minutos": 2,
+   "qResolvidas": 8,
+   "qAcertadas": 7,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-01~284",
+   "origem": "tec",
+   "data": "2026-12-01",
+   "mat": "FINPUB",
+   "topicId": "284",
+   "assuntoLivre": "",
+   "minutos": 4,
+   "qResolvidas": 7,
+   "qAcertadas": 5,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-01~307",
+   "origem": "tec",
+   "data": "2026-12-01",
+   "mat": "FINPUB",
+   "topicId": "307",
+   "assuntoLivre": "",
+   "minutos": 2,
+   "qResolvidas": 7,
+   "qAcertadas": 5,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-01~309",
+   "origem": "tec",
+   "data": "2026-12-01",
+   "mat": "FINPUB",
+   "topicId": "309",
+   "assuntoLivre": "",
+   "minutos": 1,
+   "qResolvidas": 3,
+   "qAcertadas": 3,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-01~391",
+   "origem": "tec",
+   "data": "2026-12-01",
+   "mat": "DADM",
+   "topicId": "391",
+   "assuntoLivre": "",
+   "minutos": 3,
+   "qResolvidas": 13,
+   "qAcertadas": 11,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-01~400",
+   "origem": "tec",
+   "data": "2026-12-01",
+   "mat": "DADM",
+   "topicId": "400",
+   "assuntoLivre": "",
+   "minutos": 2,
+   "qResolvidas": 10,
+   "qAcertadas": 7,
+   "obs": "reconstruída do TEC (2 assuntos)"
+  },
+  {
+   "uid": "TEC~2026-12-01~438",
+   "origem": "tec",
+   "data": "2026-12-01",
+   "mat": "CGER",
+   "topicId": "438",
+   "assuntoLivre": "",
+   "minutos": 7,
+   "qResolvidas": 18,
+   "qAcertadas": 17,
+   "obs": "reconstruída do TEC (2 assuntos)"
+  },
+  {
+   "uid": "TEC~2026-12-01~52",
+   "origem": "tec",
+   "data": "2026-12-01",
+   "mat": "DEV",
+   "topicId": "52",
+   "assuntoLivre": "",
+   "minutos": 2,
+   "qResolvidas": 7,
+   "qAcertadas": 6,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-01~62",
+   "origem": "tec",
+   "data": "2026-12-01",
+   "mat": "DEV",
+   "topicId": "62",
+   "assuntoLivre": "",
+   "minutos": 2,
+   "qResolvidas": 7,
+   "qAcertadas": 4,
    "obs": "reconstruída do TEC"
   }
  ]
