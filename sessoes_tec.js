@@ -1,6 +1,6 @@
 // Gerado por 06_Scripts/gerar_sessoes_tec.py - NAO editar a mao.
 window.SESSOES_TEC = {
- "gerado_em": "2026-12-07T06:06:38",
+ "gerado_em": "2026-12-08T08:32:54",
  "fonte": "07_TEC/TEC_Captura/tec_registros_*.json (1 sessão por dia+assunto) + resultado_simulado_*.json (1 sessão por simulado+dia+matéria)",
  "sessoes": [
   {
@@ -9986,6 +9986,150 @@ window.SESSOES_TEC = {
    "qResolvidas": 15,
    "qAcertadas": 14,
    "obs": "Simulado SIM03 (Q1-160) cronometrado"
+  },
+  {
+   "uid": "SIM~AF20~2026-12-07~AUDFIS",
+   "origem": "simulado",
+   "data": "2026-12-07",
+   "mat": "AUDFIS",
+   "topicId": null,
+   "assuntoLivre": "Simulado AF20 — AUDFIS",
+   "minutos": 8,
+   "qResolvidas": 5,
+   "qAcertadas": 3,
+   "obs": "Simulado AF20 (Q1-16) cronometrado"
+  },
+  {
+   "uid": "SIM~AF20~2026-12-07~LEGAL",
+   "origem": "simulado",
+   "data": "2026-12-07",
+   "mat": "LEGAL",
+   "topicId": null,
+   "assuntoLivre": "Simulado AF20 — LEGAL",
+   "minutos": 7,
+   "qResolvidas": 6,
+   "qAcertadas": 5,
+   "obs": "Simulado AF20 (Q1-16) cronometrado"
+  },
+  {
+   "uid": "SIM~EC01~2026-12-07~ECON",
+   "origem": "simulado",
+   "data": "2026-12-07",
+   "mat": "ECON",
+   "topicId": null,
+   "assuntoLivre": "Simulado EC01 — ECON",
+   "minutos": 16,
+   "qResolvidas": 13,
+   "qAcertadas": 11,
+   "obs": "Simulado EC01 (Q1-13) cronometrado"
+  },
+  {
+   "uid": "SIM~RD03~2026-12-07~RD",
+   "origem": "simulado",
+   "data": "2026-12-07",
+   "mat": "RD",
+   "topicId": null,
+   "assuntoLivre": "Simulado RD03 — RD",
+   "minutos": 6,
+   "qResolvidas": 25,
+   "qAcertadas": 23,
+   "obs": "Simulado RD03 (Q1-25) cronometrado"
+  },
+  {
+   "uid": "SIM~RT23~2026-12-07~RT",
+   "origem": "simulado",
+   "data": "2026-12-07",
+   "mat": "RT",
+   "topicId": null,
+   "assuntoLivre": "Simulado RT23 — RT",
+   "minutos": 6,
+   "qResolvidas": 19,
+   "qAcertadas": 14,
+   "obs": "Simulado RT23 (Q1-19) cronometrado"
+  },
+  {
+   "uid": "TEC~2026-12-07~16",
+   "origem": "tec",
+   "data": "2026-12-07",
+   "mat": "AUDFIS",
+   "topicId": "16",
+   "assuntoLivre": "",
+   "minutos": 11,
+   "qResolvidas": 19,
+   "qAcertadas": 16,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-07~223",
+   "origem": "tec",
+   "data": "2026-12-07",
+   "mat": "CDADOS",
+   "topicId": "223",
+   "assuntoLivre": "",
+   "minutos": 6,
+   "qResolvidas": 25,
+   "qAcertadas": 19,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-07~225",
+   "origem": "tec",
+   "data": "2026-12-07",
+   "mat": "CDADOS",
+   "topicId": "225",
+   "assuntoLivre": "",
+   "minutos": 9,
+   "qResolvidas": 34,
+   "qAcertadas": 29,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-07~230",
+   "origem": "tec",
+   "data": "2026-12-07",
+   "mat": "CDADOS",
+   "topicId": "230",
+   "assuntoLivre": "",
+   "minutos": 4,
+   "qResolvidas": 15,
+   "qAcertadas": 11,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-07~242",
+   "origem": "tec",
+   "data": "2026-12-07",
+   "mat": "IA",
+   "topicId": "242",
+   "assuntoLivre": "",
+   "minutos": 1,
+   "qResolvidas": 3,
+   "qAcertadas": 3,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-07~243",
+   "origem": "tec",
+   "data": "2026-12-07",
+   "mat": "IA",
+   "topicId": "243",
+   "assuntoLivre": "",
+   "minutos": 1,
+   "qResolvidas": 3,
+   "qAcertadas": 3,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-07~343",
+   "origem": "tec",
+   "data": "2026-12-07",
+   "mat": "ESTAT",
+   "topicId": "343",
+   "assuntoLivre": "",
+   "minutos": 16,
+   "qResolvidas": 16,
+   "qAcertadas": 14,
+   "obs": "reconstruída do TEC"
   }
  ]
 };

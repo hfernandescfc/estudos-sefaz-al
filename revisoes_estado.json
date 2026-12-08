@@ -170,7 +170,12 @@
     "tec_registros_2026-12-07_compesa.json",
     "resultado_simulado_RD02_2026-12-04.json",
     "resultado_simulado_RT22_2026-12-04.json",
-    "resultado_simulado_SIM03_2026-12-05.json"
+    "resultado_simulado_SIM03_2026-12-05.json",
+    "tec_registros_2026-12-08_compesa.json",
+    "resultado_simulado_AF20_2026-12-07.json",
+    "resultado_simulado_EC01_2026-12-07.json",
+    "resultado_simulado_RD03_2026-12-07.json",
+    "resultado_simulado_RT23_2026-12-07.json"
   ],
   "cadeias": {
     "Contabilidade Geral||Plano de Contas": {
@@ -236,7 +241,7 @@
           }
         },
         "d14": {
-          "prevista": "2026-12-16",
+          "prevista": "2026-12-15",
           "emitida": null
         },
         "d28": {
@@ -812,7 +817,7 @@
           "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-18",
+          "prevista": "2026-12-17",
           "emitida": null
         }
       },
@@ -1615,7 +1620,7 @@
         "3917873"
       ],
       "reinicios": 0,
-      "status": "ativa",
+      "status": "concluida",
       "etapas": {
         "d1": {
           "prevista": "2026-11-11",
@@ -1641,8 +1646,8 @@
           "emitida": "2026-12-04"
         },
         "d28": {
-          "prevista": "2026-12-14",
-          "emitida": null
+          "prevista": "2026-12-11",
+          "emitida": "2026-12-08"
         }
       },
       "amostra_base": {
@@ -2214,7 +2219,7 @@
           "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-18",
+          "prevista": "2026-12-17",
           "emitida": null
         }
       },
@@ -2445,7 +2450,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-15",
+          "prevista": "2026-12-14",
           "emitida": null
         },
         "d28": {
@@ -2507,128 +2512,115 @@
     "TI - Ciência de Dados e Inteligência Artificial||Treinamento e Avaliação de Modelos": {
       "materia": "TI - Ciência de Dados e Inteligência Artificial",
       "assunto": "Treinamento e Avaliação de Modelos",
-      "data_base": "2026-09-23",
+      "data_base": "2026-12-08",
       "cadeia_completa": true,
       "alvos_origem": [
-        "3966272",
-        "3970305"
+        "3455476",
+        "3433777",
+        "3433776",
+        "3414374",
+        "3102535",
+        "3102532"
       ],
       "reinicios": 0,
-      "status": "concluida",
+      "status": "ativa",
       "etapas": {
         "d1": {
-          "prevista": "2026-09-23",
-          "emitida": "2026-09-23"
+          "prevista": "2026-12-08",
+          "emitida": "2026-12-08"
         },
         "d6": {
-          "prevista": "2026-09-29",
-          "emitida": "2026-09-29",
-          "resultado": {
-            "aprovada": true,
-            "modo": "breve",
-            "saldo": 86,
-            "questoes": 14,
-            "palpites": 2,
-            "limiar_saldo": 85,
-            "data": "2026-09-29",
-            "fonte": "amostra de origem (D+6 breve)"
-          }
+          "prevista": "2026-12-14",
+          "emitida": null,
+          "resultado": null
         },
         "d14": {
-          "prevista": "2026-11-23",
-          "emitida": "dispensada",
-          "dispensa": {
-            "data": "2026-11-09",
-            "dominio_d6": 86,
-            "questoes_d6": 14,
-            "modo_d6": "breve"
-          }
+          "prevista": "2026-12-18",
+          "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-03",
-          "emitida": "dispensada",
-          "dispensa": {
-            "data": "2026-11-09",
-            "dominio_d6": 86,
-            "questoes_d6": 14,
-            "modo_d6": "breve"
-          }
+          "prevista": "2026-12-18",
+          "emitida": null
         }
       },
       "amostra_base": {
         "itens": {
-          "2589492": [
+          "3406159": [
             true,
             false,
             "C"
           ],
-          "2589495": [
+          "3324102": [
             true,
             false,
             "C"
           ],
-          "2716714": [
+          "3446821": [
             true,
             false,
             "E"
           ],
-          "3842052": [
-            true,
-            false,
-            "C"
-          ],
-          "3842065": [
+          "3436704": [
             true,
             false,
             "E"
           ],
-          "3857423": [
-            true,
-            false,
-            "E"
-          ],
-          "3966041": [
-            true,
-            false,
-            "E"
-          ],
-          "3966253": [
-            true,
-            false,
-            "E"
-          ],
-          "3966271": [
-            true,
-            false,
-            "E"
-          ],
-          "3966272": [
-            true,
-            true,
-            "C"
-          ],
-          "3966297": [
+          "3041801": [
             true,
             false,
             "C"
           ],
-          "3970303": [
+          "3446060": [
             true,
             false,
             "C"
           ],
-          "3970305": [
+          "3455476": [
+            false,
+            false,
+            "C"
+          ],
+          "3041810": [
+            true,
+            false,
+            "E"
+          ],
+          "3433772": [
+            true,
+            false,
+            "C"
+          ],
+          "2799659": [
+            true,
+            false,
+            "C"
+          ],
+          "3102535": [
             true,
             true,
             "C"
           ],
-          "3970733": [
+          "3433777": [
+            false,
+            false,
+            "C"
+          ],
+          "3433776": [
+            false,
+            false,
+            "E"
+          ],
+          "3102532": [
             true,
+            true,
+            "C"
+          ],
+          "3414374": [
+            false,
             false,
             "E"
           ]
-        },
-        "retro": true
+        }
       }
     },
     "TI - Engenharia de Software||Conceitos e Tipos de Testes de Software": {
@@ -2754,7 +2746,7 @@
         },
         "d6": {
           "prevista": "2026-12-08",
-          "emitida": null,
+          "emitida": "2026-12-08",
           "resultado": null
         },
         "d14": {
@@ -3925,10 +3917,15 @@
         "3639435",
         "2876033",
         "3970300",
-        "4144611"
+        "4144611",
+        "2798094",
+        "2818605",
+        "3405908",
+        "3436607",
+        "3437374"
       ],
       "reinicios": 0,
-      "status": "ativa",
+      "status": "concluida",
       "etapas": {
         "d1": {
           "prevista": "2026-09-25",
@@ -3955,14 +3952,198 @@
         },
         "d28": {
           "prevista": "2026-12-03",
-          "emitida": null,
+          "emitida": "2026-12-08",
           "grade": {
             "semana": 14,
             "via": "rev",
             "dias": [
               "2026-12-07"
             ],
-            "desde": "2026-11-30"
+            "desde": "2026-11-30",
+            "itens": {
+              "3148375": [
+                true,
+                false,
+                "C"
+              ],
+              "3186894": [
+                true,
+                false,
+                "C"
+              ],
+              "3255393": [
+                true,
+                false,
+                "C"
+              ],
+              "2799345": [
+                true,
+                false,
+                "E"
+              ],
+              "3437639": [
+                true,
+                false,
+                "E"
+              ],
+              "2798059": [
+                true,
+                false,
+                "E"
+              ],
+              "2798057": [
+                true,
+                false,
+                "C"
+              ],
+              "3324095": [
+                true,
+                false,
+                "C"
+              ],
+              "3340939": [
+                true,
+                false,
+                "E"
+              ],
+              "3437374": [
+                false,
+                false,
+                "E"
+              ],
+              "2818605": [
+                false,
+                false,
+                "E"
+              ],
+              "3148398": [
+                true,
+                false,
+                "E"
+              ],
+              "2798068": [
+                true,
+                false,
+                "C"
+              ],
+              "2798096": [
+                true,
+                false,
+                "E"
+              ],
+              "2798146": [
+                true,
+                false,
+                "E"
+              ],
+              "3433780": [
+                true,
+                false,
+                "C"
+              ],
+              "3339242": [
+                true,
+                false,
+                "E"
+              ],
+              "2798094": [
+                false,
+                false,
+                "C"
+              ],
+              "3436607": [
+                false,
+                false,
+                "C"
+              ],
+              "3436609": [
+                true,
+                false,
+                "E"
+              ],
+              "3405884": [
+                true,
+                false,
+                "C"
+              ],
+              "2798360": [
+                true,
+                false,
+                "E"
+              ],
+              "2798362": [
+                true,
+                false,
+                "C"
+              ],
+              "3148393": [
+                true,
+                false,
+                "C"
+              ],
+              "2798364": [
+                true,
+                false,
+                "C"
+              ],
+              "2798052": [
+                true,
+                false,
+                "C"
+              ],
+              "3428338": [
+                true,
+                false,
+                "C"
+              ],
+              "2798351": [
+                true,
+                false,
+                "E"
+              ],
+              "3428332": [
+                true,
+                false,
+                "C"
+              ],
+              "3324100": [
+                true,
+                false,
+                "C"
+              ],
+              "3373705": [
+                true,
+                false,
+                "C"
+              ],
+              "3446805": [
+                true,
+                false,
+                "E"
+              ],
+              "3405889": [
+                true,
+                false,
+                "E"
+              ],
+              "3405908": [
+                false,
+                false,
+                "E"
+              ]
+            }
+          },
+          "via": "grade",
+          "resultado": {
+            "pct": 85,
+            "saldo": 71,
+            "questoes": 34,
+            "limiar_saldo": 70,
+            "aprovada": true,
+            "data": "2026-12-08",
+            "fonte": "tec_registros_2026-12-08_compesa.json",
+            "fracao_me": 0.0,
+            "via": "grade"
           }
         }
       },
@@ -4301,7 +4482,7 @@
         "SIM:AF14:Q1-30:21"
       ],
       "reinicios": 1,
-      "status": "ativa",
+      "status": "concluida",
       "etapas": {
         "d1": {
           "prevista": "2026-11-12",
@@ -4317,8 +4498,8 @@
           "emitida": "2026-11-25"
         },
         "d28": {
-          "prevista": "2026-12-14",
-          "emitida": null
+          "prevista": "2026-12-11",
+          "emitida": "2026-12-08"
         }
       },
       "amostra_base": {
@@ -4518,7 +4699,7 @@
           }
         },
         "d14": {
-          "prevista": "2026-12-14",
+          "prevista": "2026-12-11",
           "emitida": null
         },
         "d28": {
@@ -4962,7 +5143,7 @@
         },
         "d6": {
           "prevista": "2026-12-08",
-          "emitida": null,
+          "emitida": "2026-12-08",
           "resultado": null
         },
         "d14": {
@@ -6301,11 +6482,11 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-08",
+          "prevista": "2026-12-09",
           "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-11",
+          "prevista": "2026-12-10",
           "emitida": null
         }
       },
@@ -6364,105 +6545,251 @@
     "Reforma Tributária||Tabela cCredPres — crédito presumido": {
       "materia": "Reforma Tributária",
       "assunto": "Tabela cCredPres — crédito presumido",
-      "data_base": "2026-09-29",
+      "data_base": "2026-12-07",
       "cadeia_completa": true,
-      "alvos_origem": [
-        "SIM:RT11:Q1-11:4",
-        "SIM:RT11:Q1-11:5",
-        "SIM:RT11:Q1-11:8",
-        "SIM:RT11:Q1-11:11",
-        "SIM:RT11:Q1-11:2",
-        "SIM:RT11:Q1-11:6"
-      ],
-      "reinicios": 0,
+      "reinicios": 1,
       "status": "ativa",
+      "alvos_origem": [
+        "SIM:RT23:Q1-19:1",
+        "SIM:RT23:Q1-19:13"
+      ],
+      "amostra_base": {
+        "itens": {
+          "SIM:RT23:Q1-19:1": [
+            false,
+            true,
+            "C"
+          ],
+          "SIM:RT23:Q1-19:3": [
+            true,
+            false,
+            "C"
+          ],
+          "SIM:RT23:Q1-19:4": [
+            true,
+            false,
+            "E"
+          ],
+          "SIM:RT23:Q1-19:8": [
+            true,
+            false,
+            "E"
+          ],
+          "SIM:RT23:Q1-19:11": [
+            true,
+            false,
+            "E"
+          ],
+          "SIM:RT23:Q1-19:13": [
+            false,
+            false,
+            "C"
+          ],
+          "SIM:RT23:Q1-19:14": [
+            true,
+            false,
+            "E"
+          ],
+          "SIM:RT23:Q1-19:15": [
+            true,
+            false,
+            "E"
+          ],
+          "SIM:RT23:Q1-19:19": [
+            true,
+            false,
+            "C"
+          ]
+        }
+      },
       "etapas": {
         "d1": {
-          "prevista": "2026-09-30",
-          "emitida": "2026-09-30"
+          "prevista": "2026-12-08",
+          "emitida": "2026-12-08"
         },
         "d6": {
-          "prevista": "2026-10-06",
-          "emitida": "2026-10-06",
-          "resultado": null
+          "prevista": "2026-12-11",
+          "emitida": null
         },
         "d14": {
-          "prevista": "2026-11-26",
-          "emitida": "2026-11-26"
+          "prevista": "2026-12-18",
+          "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-03",
-          "emitida": null,
-          "grade": {
-            "semana": 14,
-            "via": "rev",
-            "dias": [
-              "2026-12-07",
-              "2026-12-11"
-            ],
-            "desde": "2026-11-30"
-          }
+          "prevista": "2026-12-18",
+          "emitida": null
         }
       },
       "origem": "simulado",
       "topico": 131,
-      "amostra_base": {
-        "itens": {
-          "SIM:RT11:Q1-11:1": [
-            true,
-            false,
-            "C"
+      "reaberta": {
+        "data": "2026-12-08",
+        "motivo": "D+28 na grade reprovado no RT23 (dominio 56% em 9 q., limiar 70%); reaberta na folha 2026-12-08 (a folha decide se reabre)",
+        "anterior": {
+          "materia": "Reforma Tributária",
+          "assunto": "Tabela cCredPres — crédito presumido",
+          "data_base": "2026-09-29",
+          "cadeia_completa": true,
+          "alvos_origem": [
+            "SIM:RT11:Q1-11:4",
+            "SIM:RT11:Q1-11:5",
+            "SIM:RT11:Q1-11:8",
+            "SIM:RT11:Q1-11:11",
+            "SIM:RT11:Q1-11:2",
+            "SIM:RT11:Q1-11:6",
+            "SIM:RT23:Q1-19:1",
+            "SIM:RT23:Q1-19:13"
           ],
-          "SIM:RT11:Q1-11:2": [
-            true,
-            true,
-            "E"
-          ],
-          "SIM:RT11:Q1-11:3": [
-            true,
-            false,
-            "E"
-          ],
-          "SIM:RT11:Q1-11:4": [
-            false,
-            false,
-            "C"
-          ],
-          "SIM:RT11:Q1-11:5": [
-            false,
-            false,
-            "E"
-          ],
-          "SIM:RT11:Q1-11:6": [
-            true,
-            true,
-            "C"
-          ],
-          "SIM:RT11:Q1-11:7": [
-            true,
-            false,
-            "E"
-          ],
-          "SIM:RT11:Q1-11:8": [
-            false,
-            false,
-            "E"
-          ],
-          "SIM:RT11:Q1-11:9": [
-            true,
-            false,
-            "C"
-          ],
-          "SIM:RT11:Q1-11:10": [
-            true,
-            false,
-            "E"
-          ],
-          "SIM:RT11:Q1-11:11": [
-            false,
-            false,
-            "C"
-          ]
+          "reinicios": 0,
+          "status": "concluida",
+          "etapas": {
+            "d1": {
+              "prevista": "2026-09-30",
+              "emitida": "2026-09-30"
+            },
+            "d6": {
+              "prevista": "2026-10-06",
+              "emitida": "2026-10-06",
+              "resultado": null
+            },
+            "d14": {
+              "prevista": "2026-11-26",
+              "emitida": "2026-11-26"
+            },
+            "d28": {
+              "prevista": "2026-12-03",
+              "emitida": "2026-12-07",
+              "grade": {
+                "semana": 14,
+                "via": "rev",
+                "dias": [
+                  "2026-12-07",
+                  "2026-12-11"
+                ],
+                "desde": "2026-11-30",
+                "itens": {
+                  "SIM:RT23:Q1-19:1": [
+                    false,
+                    true,
+                    "C"
+                  ],
+                  "SIM:RT23:Q1-19:3": [
+                    true,
+                    false,
+                    "C"
+                  ],
+                  "SIM:RT23:Q1-19:4": [
+                    true,
+                    false,
+                    "E"
+                  ],
+                  "SIM:RT23:Q1-19:8": [
+                    true,
+                    false,
+                    "E"
+                  ],
+                  "SIM:RT23:Q1-19:11": [
+                    true,
+                    false,
+                    "E"
+                  ],
+                  "SIM:RT23:Q1-19:13": [
+                    false,
+                    false,
+                    "C"
+                  ],
+                  "SIM:RT23:Q1-19:14": [
+                    true,
+                    false,
+                    "E"
+                  ],
+                  "SIM:RT23:Q1-19:15": [
+                    true,
+                    false,
+                    "E"
+                  ],
+                  "SIM:RT23:Q1-19:19": [
+                    true,
+                    false,
+                    "C"
+                  ]
+                }
+              },
+              "via": "grade",
+              "resultado": {
+                "pct": 78,
+                "saldo": 56,
+                "questoes": 9,
+                "limiar_saldo": 70,
+                "aprovada": false,
+                "data": "2026-12-07",
+                "fonte": "resultado_simulado_RT23_2026-12-07.json",
+                "fracao_me": 0.0,
+                "via": "grade"
+              }
+            }
+          },
+          "origem": "simulado",
+          "topico": 131,
+          "amostra_base": {
+            "itens": {
+              "SIM:RT11:Q1-11:1": [
+                true,
+                false,
+                "C"
+              ],
+              "SIM:RT11:Q1-11:2": [
+                true,
+                true,
+                "E"
+              ],
+              "SIM:RT11:Q1-11:3": [
+                true,
+                false,
+                "E"
+              ],
+              "SIM:RT11:Q1-11:4": [
+                false,
+                false,
+                "C"
+              ],
+              "SIM:RT11:Q1-11:5": [
+                false,
+                false,
+                "E"
+              ],
+              "SIM:RT11:Q1-11:6": [
+                true,
+                true,
+                "C"
+              ],
+              "SIM:RT11:Q1-11:7": [
+                true,
+                false,
+                "E"
+              ],
+              "SIM:RT11:Q1-11:8": [
+                false,
+                false,
+                "E"
+              ],
+              "SIM:RT11:Q1-11:9": [
+                true,
+                false,
+                "C"
+              ],
+              "SIM:RT11:Q1-11:10": [
+                true,
+                false,
+                "E"
+              ],
+              "SIM:RT11:Q1-11:11": [
+                false,
+                false,
+                "C"
+              ]
+            }
+          }
         }
       }
     },
@@ -7266,89 +7593,247 @@
     "Reforma Tributária||Apuração assistida": {
       "materia": "Reforma Tributária",
       "assunto": "Apuração assistida",
-      "data_base": "2026-10-01",
+      "data_base": "2026-12-07",
       "cadeia_completa": true,
-      "alvos_origem": [
-        "SIM:RT01:Q1-30:23",
-        "SIM:RT01:Q1-30:24",
-        "SIM:RT01:Q1-30:26",
-        "SIM:RT01:Q1-30:28",
-        "SIM:RT01:Q1-30:29"
-      ],
-      "reinicios": 0,
+      "reinicios": 1,
       "status": "ativa",
-      "etapas": {
-        "d1": {
-          "prevista": "2026-10-02",
-          "emitida": "2026-10-02"
-        },
-        "d6": {
-          "prevista": "2026-10-07",
-          "emitida": "2026-10-07",
-          "resultado": null
-        },
-        "d14": {
-          "prevista": "2026-11-26",
-          "emitida": "2026-11-26"
-        },
-        "d28": {
-          "prevista": "2026-12-04",
-          "emitida": null,
-          "grade": {
-            "semana": 14,
-            "via": "rev",
-            "dias": [
-              "2026-12-07",
-              "2026-12-11"
-            ],
-            "desde": "2026-11-30"
-          }
-        }
-      },
-      "origem": "simulado",
-      "topico": 132,
+      "alvos_origem": [
+        "SIM:RT23:Q1-19:2",
+        "SIM:RT23:Q1-19:5",
+        "SIM:RT23:Q1-19:12"
+      ],
       "amostra_base": {
         "itens": {
-          "SIM:RT01:Q1-30:23": [
+          "SIM:RT23:Q1-19:2": [
             false,
-            true,
+            false,
             "C"
           ],
-          "SIM:RT01:Q1-30:24": [
+          "SIM:RT23:Q1-19:5": [
             false,
             false,
             "E"
           ],
-          "SIM:RT01:Q1-30:25": [
-            true,
-            false,
-            "C"
-          ],
-          "SIM:RT01:Q1-30:26": [
-            true,
-            true,
-            "E"
-          ],
-          "SIM:RT01:Q1-30:27": [
+          "SIM:RT23:Q1-19:6": [
             true,
             false,
             "C"
           ],
-          "SIM:RT01:Q1-30:28": [
+          "SIM:RT23:Q1-19:7": [
             true,
-            true,
+            false,
             "E"
           ],
-          "SIM:RT01:Q1-30:29": [
+          "SIM:RT23:Q1-19:9": [
             true,
+            false,
+            "C"
+          ],
+          "SIM:RT23:Q1-19:10": [
             true,
+            false,
             "E"
           ],
-          "SIM:RT01:Q1-30:30": [
+          "SIM:RT23:Q1-19:12": [
+            false,
+            false,
+            "E"
+          ],
+          "SIM:RT23:Q1-19:16": [
+            true,
+            false,
+            "E"
+          ],
+          "SIM:RT23:Q1-19:17": [
+            true,
+            false,
+            "E"
+          ],
+          "SIM:RT23:Q1-19:18": [
             true,
             false,
             "C"
           ]
+        }
+      },
+      "etapas": {
+        "d1": {
+          "prevista": "2026-12-08",
+          "emitida": "2026-12-08"
+        },
+        "d6": {
+          "prevista": "2026-12-11",
+          "emitida": null
+        },
+        "d14": {
+          "prevista": "2026-12-18",
+          "emitida": null
+        },
+        "d28": {
+          "prevista": "2026-12-18",
+          "emitida": null
+        }
+      },
+      "origem": "simulado",
+      "topico": 132,
+      "reaberta": {
+        "data": "2026-12-08",
+        "motivo": "D+28 na grade reprovado no RT23 (dominio 40% em 10 q., limiar 70%); reaberta na folha 2026-12-08 (a folha decide se reabre)",
+        "anterior": {
+          "materia": "Reforma Tributária",
+          "assunto": "Apuração assistida",
+          "data_base": "2026-10-01",
+          "cadeia_completa": true,
+          "alvos_origem": [
+            "SIM:RT01:Q1-30:23",
+            "SIM:RT01:Q1-30:24",
+            "SIM:RT01:Q1-30:26",
+            "SIM:RT01:Q1-30:28",
+            "SIM:RT01:Q1-30:29",
+            "SIM:RT23:Q1-19:12",
+            "SIM:RT23:Q1-19:2",
+            "SIM:RT23:Q1-19:5"
+          ],
+          "reinicios": 0,
+          "status": "concluida",
+          "etapas": {
+            "d1": {
+              "prevista": "2026-10-02",
+              "emitida": "2026-10-02"
+            },
+            "d6": {
+              "prevista": "2026-10-07",
+              "emitida": "2026-10-07",
+              "resultado": null
+            },
+            "d14": {
+              "prevista": "2026-11-26",
+              "emitida": "2026-11-26"
+            },
+            "d28": {
+              "prevista": "2026-12-04",
+              "emitida": "2026-12-07",
+              "grade": {
+                "semana": 14,
+                "via": "rev",
+                "dias": [
+                  "2026-12-07",
+                  "2026-12-11"
+                ],
+                "desde": "2026-11-30",
+                "itens": {
+                  "SIM:RT23:Q1-19:2": [
+                    false,
+                    false,
+                    "C"
+                  ],
+                  "SIM:RT23:Q1-19:5": [
+                    false,
+                    false,
+                    "E"
+                  ],
+                  "SIM:RT23:Q1-19:6": [
+                    true,
+                    false,
+                    "C"
+                  ],
+                  "SIM:RT23:Q1-19:7": [
+                    true,
+                    false,
+                    "E"
+                  ],
+                  "SIM:RT23:Q1-19:9": [
+                    true,
+                    false,
+                    "C"
+                  ],
+                  "SIM:RT23:Q1-19:10": [
+                    true,
+                    false,
+                    "E"
+                  ],
+                  "SIM:RT23:Q1-19:12": [
+                    false,
+                    false,
+                    "E"
+                  ],
+                  "SIM:RT23:Q1-19:16": [
+                    true,
+                    false,
+                    "E"
+                  ],
+                  "SIM:RT23:Q1-19:17": [
+                    true,
+                    false,
+                    "E"
+                  ],
+                  "SIM:RT23:Q1-19:18": [
+                    true,
+                    false,
+                    "C"
+                  ]
+                }
+              },
+              "via": "grade",
+              "resultado": {
+                "pct": 70,
+                "saldo": 40,
+                "questoes": 10,
+                "limiar_saldo": 70,
+                "aprovada": false,
+                "data": "2026-12-07",
+                "fonte": "resultado_simulado_RT23_2026-12-07.json",
+                "fracao_me": 0.0,
+                "via": "grade"
+              }
+            }
+          },
+          "origem": "simulado",
+          "topico": 132,
+          "amostra_base": {
+            "itens": {
+              "SIM:RT01:Q1-30:23": [
+                false,
+                true,
+                "C"
+              ],
+              "SIM:RT01:Q1-30:24": [
+                false,
+                false,
+                "E"
+              ],
+              "SIM:RT01:Q1-30:25": [
+                true,
+                false,
+                "C"
+              ],
+              "SIM:RT01:Q1-30:26": [
+                true,
+                true,
+                "E"
+              ],
+              "SIM:RT01:Q1-30:27": [
+                true,
+                false,
+                "C"
+              ],
+              "SIM:RT01:Q1-30:28": [
+                true,
+                true,
+                "E"
+              ],
+              "SIM:RT01:Q1-30:29": [
+                true,
+                true,
+                "E"
+              ],
+              "SIM:RT01:Q1-30:30": [
+                true,
+                false,
+                "C"
+              ]
+            }
+          }
         }
       }
     },
@@ -8394,11 +8879,11 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-08",
+          "prevista": "2026-12-09",
           "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-11",
+          "prevista": "2026-12-10",
           "emitida": null
         }
       },
@@ -10516,7 +11001,7 @@
         "SIM:AL17:Q1-22:21"
       ],
       "reinicios": 1,
-      "status": "ativa",
+      "status": "concluida",
       "etapas": {
         "d1": {
           "prevista": "2026-11-12",
@@ -10532,8 +11017,8 @@
           "emitida": "2026-11-25"
         },
         "d28": {
-          "prevista": "2026-12-14",
-          "emitida": null
+          "prevista": "2026-12-11",
+          "emitida": "2026-12-08"
         }
       },
       "amostra_base": {
@@ -11294,7 +11779,14 @@
               "2026-12-09",
               "2026-12-10"
             ],
-            "desde": "2026-11-30"
+            "desde": "2026-11-30",
+            "itens": {
+              "4279409": [
+                true,
+                false,
+                "E"
+              ]
+            }
           }
         }
       },
@@ -11418,7 +11910,7 @@
         "SIM:AL20:Q1-8:2"
       ],
       "reinicios": 1,
-      "status": "ativa",
+      "status": "concluida",
       "etapas": {
         "d1": {
           "prevista": "2026-11-11",
@@ -11434,8 +11926,8 @@
           "emitida": "2026-11-27"
         },
         "d28": {
-          "prevista": "2026-12-14",
-          "emitida": null
+          "prevista": "2026-12-10",
+          "emitida": "2026-12-08"
         }
       },
       "amostra_base": {
@@ -12047,11 +12539,11 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-08",
+          "prevista": "2026-12-09",
           "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-11",
+          "prevista": "2026-12-10",
           "emitida": null
         }
       },
@@ -12195,11 +12687,11 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-16",
+          "prevista": "2026-12-15",
           "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-18",
+          "prevista": "2026-12-17",
           "emitida": null
         }
       },
@@ -13664,194 +14156,167 @@
     "TI - Ciência de Dados e Inteligência Artificial||Modelagem Dimensional": {
       "materia": "TI - Ciência de Dados e Inteligência Artificial",
       "assunto": "Modelagem Dimensional",
-      "data_base": "2026-10-19",
+      "data_base": "2026-12-08",
       "cadeia_completa": true,
       "alvos_origem": [
-        "1509656",
-        "1813373",
-        "1937667",
-        "2012284",
-        "3663368",
-        "1510063",
-        "2012286",
-        "2271460",
-        "3685191",
-        "3970293",
-        "3970294"
+        "3291773",
+        "2841573",
+        "3102191",
+        "2603864",
+        "3102193",
+        "3255390",
+        "3917824"
       ],
-      "reinicios": 0,
+      "reinicios": 1,
       "status": "ativa",
       "etapas": {
         "d1": {
-          "prevista": "2026-10-20",
-          "emitida": "2026-10-20"
+          "prevista": "2026-12-08",
+          "emitida": "2026-12-08"
         },
         "d6": {
-          "prevista": "2026-10-26",
-          "emitida": "2026-10-26",
+          "prevista": "2026-12-14",
+          "emitida": null,
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-07",
-          "emitida": "2026-12-07",
-          "grade_sem_teste": [
-            {
-              "semana": 13,
-              "itens": 2,
-              "data": "2026-12-07"
-            }
-          ]
+          "prevista": "2026-12-18",
+          "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-09",
+          "prevista": "2026-12-18",
           "emitida": null
         }
       },
       "amostra_base": {
         "itens": {
-          "1144317": [
+          "3324088": [
+            true,
+            false,
+            "C"
+          ],
+          "2637558": [
             true,
             false,
             "E"
           ],
-          "1509656": [
-            false,
-            false,
-            "E"
-          ],
-          "1510063": [
-            true,
-            true,
-            "C"
-          ],
-          "1718739": [
-            true,
-            false,
-            "C"
-          ],
-          "1813373": [
-            false,
-            false,
-            "C"
-          ],
-          "1937649": [
-            true,
-            false,
-            "C"
-          ],
-          "1937667": [
-            false,
-            false,
-            "E"
-          ],
-          "2012284": [
-            false,
-            false,
-            "C"
-          ],
-          "2012286": [
-            true,
-            true,
-            "E"
-          ],
-          "2013420": [
-            true,
-            false,
-            "C"
-          ],
-          "2157878": [
-            true,
-            false,
-            "C"
-          ],
-          "2271460": [
-            true,
-            true,
-            "E"
-          ],
-          "2271546": [
-            true,
-            false,
-            "C"
-          ],
-          "2716686": [
-            true,
-            false,
-            "C"
-          ],
-          "3041191": [
+          "3148376": [
             true,
             false,
             "E"
           ],
-          "3076450": [
+          "2796648": [
             true,
             false,
             "E"
           ],
-          "3172508": [
+          "3191081": [
+            true,
+            false,
+            "E"
+          ],
+          "3340857": [
+            true,
+            false,
+            "E"
+          ],
+          "3291773": [
+            false,
+            false,
+            "E"
+          ],
+          "3206132": [
             true,
             false,
             "C"
           ],
-          "3172513": [
+          "2841573": [
+            false,
+            false,
+            "C"
+          ],
+          "3504026": [
             true,
             false,
             "E"
           ],
-          "3173538": [
+          "3102191": [
+            false,
+            false,
+            "E"
+          ],
+          "2775891": [
             true,
             false,
             "E"
           ],
-          "3400214": [
-            true,
+          "2603864": [
             false,
-            "A"
-          ],
-          "3639432": [
-            true,
             false,
-            "D"
+            "C"
           ],
-          "3663366": [
+          "3598787": [
             true,
             false,
             "C"
           ],
-          "3663368": [
+          "3102193": [
             false,
             false,
-            "E"
-          ],
-          "3685191": [
-            true,
-            true,
-            "B"
-          ],
-          "3970293": [
-            true,
-            true,
-            "E"
-          ],
-          "3970294": [
-            true,
-            true,
             "C"
           ],
-          "3970295": [
+          "3102198": [
+            true,
+            false,
+            "E"
+          ],
+          "3259916": [
+            true,
+            false,
+            "E"
+          ],
+          "3340507": [
             true,
             false,
             "C"
           ],
-          "3970297": [
+          "3238265": [
+            true,
+            false,
+            "C"
+          ],
+          "3255390": [
+            false,
+            false,
+            "E"
+          ],
+          "3206811": [
             true,
             false,
             "E"
+          ],
+          "3102201": [
+            true,
+            false,
+            "C"
+          ],
+          "3405870": [
+            true,
+            false,
+            "C"
+          ],
+          "3917825": [
+            true,
+            false,
+            "C"
+          ],
+          "3917824": [
+            true,
+            true,
+            "C"
           ]
         }
-      },
-      "data_base_corrigida": "nome do arquivo = data da folha (20/10); respostas de 19/10"
+      }
     },
     "TI - Engenharia de Software||DevOps, IaC, Integração Contínua e Entrega Contínua": {
       "materia": "TI - Engenharia de Software",
@@ -14066,7 +14531,7 @@
         "2292561"
       ],
       "reinicios": 0,
-      "status": "ativa",
+      "status": "concluida",
       "etapas": {
         "d1": {
           "prevista": "2026-10-23",
@@ -14099,8 +14564,8 @@
           ]
         },
         "d28": {
-          "prevista": "2026-12-11",
-          "emitida": null
+          "prevista": "2026-12-10",
+          "emitida": "2026-12-08"
         }
       },
       "amostra_base": {
@@ -14560,7 +15025,7 @@
         "2007701"
       ],
       "reinicios": 0,
-      "status": "ativa",
+      "status": "concluida",
       "etapas": {
         "d1": {
           "prevista": "2026-10-23",
@@ -14576,8 +15041,8 @@
           "emitida": "2026-12-07"
         },
         "d28": {
-          "prevista": "2026-12-11",
-          "emitida": null
+          "prevista": "2026-12-10",
+          "emitida": "2026-12-08"
         }
       },
       "amostra_base": {
@@ -15641,7 +16106,7 @@
           "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-14",
+          "prevista": "2026-12-11",
           "emitida": null
         }
       },
@@ -16003,7 +16468,7 @@
           "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-18",
+          "prevista": "2026-12-17",
           "emitida": null
         }
       },
@@ -16104,7 +16569,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-16",
+          "prevista": "2026-12-15",
           "emitida": null
         },
         "d28": {
@@ -16488,89 +16953,98 @@
     "Economia e Finanças Públicas||Concorrência Perfeita": {
       "materia": "Economia e Finanças Públicas",
       "assunto": "Concorrência Perfeita",
-      "data_base": "2026-11-03",
+      "data_base": "2026-12-07",
       "cadeia_completa": true,
       "alvos_origem": [
-        "2856150",
-        "2208053",
-        "1143658"
+        "SIM:EC01:Q1-13:2",
+        "SIM:EC01:Q1-13:11",
+        "SIM:EC01:Q1-13:1",
+        "SIM:EC01:Q1-13:10"
       ],
-      "reinicios": 1,
-      "status": "concluida",
+      "reinicios": 0,
+      "status": "ativa",
       "etapas": {
         "d1": {
-          "prevista": "2026-11-03",
-          "emitida": "2026-11-03"
+          "prevista": "2026-12-08",
+          "emitida": "2026-12-08"
         },
         "d6": {
-          "prevista": "2026-11-09",
-          "emitida": "2026-11-09",
+          "prevista": "2026-12-11",
+          "emitida": null,
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-04",
-          "emitida": "2026-12-04",
-          "grade_sem_teste": [
-            {
-              "semana": 11,
-              "itens": 1,
-              "data": "2026-11-23"
-            }
-          ]
+          "prevista": "2026-12-18",
+          "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-10",
-          "emitida": "2026-12-07"
+          "prevista": "2026-12-18",
+          "emitida": null
         }
       },
       "amostra_base": {
         "itens": {
-          "2856150": [
-            false,
-            false,
-            "C"
-          ],
-          "2208053": [
-            true,
-            true,
-            "C"
-          ],
-          "1504126": [
-            true,
-            false,
-            "C"
-          ],
-          "1504128": [
-            true,
-            false,
-            "E"
-          ],
-          "1718305": [
-            true,
-            false,
-            "C"
-          ],
-          "1143658": [
+          "SIM:EC01:Q1-13:1": [
             true,
             true,
             "E"
           ],
-          "2795172": [
+          "SIM:EC01:Q1-13:2": [
             false,
             false,
             "C"
           ],
-          "2795707": [
-            true,
-            true,
-            "A"
-          ],
-          "2924542": [
+          "SIM:EC01:Q1-13:3": [
             true,
             false,
-            "B"
+            "E"
           ],
-          "3599606": [
+          "SIM:EC01:Q1-13:4": [
+            true,
+            false,
+            "C"
+          ],
+          "SIM:EC01:Q1-13:5": [
+            true,
+            false,
+            "C"
+          ],
+          "SIM:EC01:Q1-13:6": [
+            true,
+            false,
+            "C"
+          ],
+          "SIM:EC01:Q1-13:7": [
+            true,
+            false,
+            "E"
+          ],
+          "SIM:EC01:Q1-13:8": [
+            true,
+            false,
+            "C"
+          ],
+          "SIM:EC01:Q1-13:9": [
+            true,
+            false,
+            "E"
+          ],
+          "SIM:EC01:Q1-13:10": [
+            true,
+            true,
+            "C"
+          ],
+          "SIM:EC01:Q1-13:11": [
+            false,
+            false,
+            "E"
+          ],
+          "SIM:EC01:Q1-13:12": [
+            true,
+            false,
+            "E"
+          ],
+          "SIM:EC01:Q1-13:13": [
             true,
             false,
             "C"
@@ -16622,7 +17096,7 @@
           ]
         },
         "d28": {
-          "prevista": "2026-12-18",
+          "prevista": "2026-12-17",
           "emitida": null
         }
       },
@@ -16680,7 +17154,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-15",
+          "prevista": "2026-12-14",
           "emitida": null,
           "grade_sem_teste": [
             {
@@ -16882,7 +17356,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-16",
+          "prevista": "2026-12-15",
           "emitida": null,
           "grade_sem_teste": [
             {
@@ -17812,7 +18286,7 @@
           }
         },
         "d14": {
-          "prevista": "2026-12-16",
+          "prevista": "2026-12-15",
           "emitida": null
         },
         "d28": {
@@ -18106,7 +18580,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-08",
+          "prevista": "2026-12-09",
           "emitida": null
         },
         "d28": {
@@ -18247,7 +18721,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-15",
+          "prevista": "2026-12-14",
           "emitida": null,
           "grade_sem_teste": [
             {
@@ -18323,7 +18797,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-17",
+          "prevista": "2026-12-16",
           "emitida": null
         },
         "d28": {
@@ -18540,7 +19014,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-15",
+          "prevista": "2026-12-14",
           "emitida": null
         },
         "d28": {
@@ -20016,10 +20490,10 @@
         },
         "d14": {
           "prevista": "2026-12-08",
-          "emitida": null
+          "emitida": "2026-12-08"
         },
         "d28": {
-          "prevista": "2026-12-11",
+          "prevista": "2026-12-10",
           "emitida": null
         }
       },
@@ -20192,7 +20666,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-17",
+          "prevista": "2026-12-16",
           "emitida": null
         },
         "d28": {
@@ -21169,7 +21643,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-17",
+          "prevista": "2026-12-16",
           "emitida": null
         },
         "d28": {
@@ -21309,7 +21783,7 @@
         "4023721"
       ],
       "reinicios": 1,
-      "status": "ativa",
+      "status": "concluida",
       "etapas": {
         "d1": {
           "prevista": "2026-11-12",
@@ -21332,8 +21806,8 @@
           ]
         },
         "d28": {
-          "prevista": "2026-12-14",
-          "emitida": null
+          "prevista": "2026-12-11",
+          "emitida": "2026-12-08"
         }
       },
       "amostra_base": {
@@ -21452,10 +21926,12 @@
       "cadeia_completa": true,
       "alvos_origem": [
         "2714794",
-        "2591546"
+        "2591546",
+        "2798120",
+        "3405797"
       ],
       "reinicios": 0,
-      "status": "ativa",
+      "status": "concluida",
       "etapas": {
         "d1": {
           "prevista": "2026-10-29",
@@ -21468,19 +21944,113 @@
         },
         "d14": {
           "prevista": "2026-12-01",
-          "emitida": null,
+          "emitida": "2026-12-08",
           "grade": {
             "semana": 14,
             "via": "rev",
             "dias": [
               "2026-12-07"
             ],
-            "desde": "2026-11-30"
+            "desde": "2026-11-30",
+            "itens": {
+              "1935602": [
+                true,
+                false,
+                "E"
+              ],
+              "3906385": [
+                true,
+                false,
+                "E"
+              ],
+              "3603425": [
+                true,
+                false,
+                "E"
+              ],
+              "2798120": [
+                false,
+                true,
+                "E"
+              ],
+              "3250556": [
+                true,
+                false,
+                "E"
+              ],
+              "3405797": [
+                false,
+                false,
+                "C"
+              ],
+              "3407721": [
+                true,
+                false,
+                "E"
+              ],
+              "3906383": [
+                true,
+                false,
+                "C"
+              ],
+              "2638992": [
+                true,
+                false,
+                "E"
+              ],
+              "2398815": [
+                true,
+                false,
+                "C"
+              ],
+              "3203922": [
+                true,
+                false,
+                "C"
+              ],
+              "3203923": [
+                true,
+                false,
+                "C"
+              ],
+              "2856245": [
+                true,
+                false,
+                "C"
+              ],
+              "2856250": [
+                true,
+                false,
+                "E"
+              ],
+              "2856256": [
+                true,
+                false,
+                "C"
+              ],
+              "2856263": [
+                true,
+                false,
+                "E"
+              ]
+            }
+          },
+          "via": "grade",
+          "resultado": {
+            "pct": 88,
+            "saldo": 75,
+            "questoes": 16,
+            "limiar_saldo": 70,
+            "aprovada": true,
+            "data": "2026-12-08",
+            "fonte": "tec_registros_2026-12-08_compesa.json",
+            "fracao_me": 0.0,
+            "via": "grade"
           }
         },
         "d28": {
-          "prevista": "2026-12-07",
-          "emitida": null
+          "prevista": "2026-12-10",
+          "emitida": "2026-12-08"
         }
       },
       "amostra_base": {
@@ -21621,7 +22191,18 @@
         "d6": {
           "prevista": "2026-12-07",
           "emitida": "2026-12-07",
-          "resultado": null
+          "resultado": {
+            "pct": 100,
+            "saldo": 100,
+            "questoes": 2,
+            "limiar_saldo": 70,
+            "aprovada": true,
+            "data": "2026-12-07",
+            "fonte": "resultado_simulado_RD03_2026-12-07.json",
+            "dirigido": true,
+            "fracao_me": 0.0,
+            "chance_base": 0.5
+          }
         },
         "d14": {
           "prevista": "2026-12-18",
@@ -21692,7 +22273,7 @@
           "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-14",
+          "prevista": "2026-12-11",
           "emitida": null
         }
       },
@@ -22259,10 +22840,10 @@
         },
         "d14": {
           "prevista": "2026-12-08",
-          "emitida": null
+          "emitida": "2026-12-08"
         },
         "d28": {
-          "prevista": "2026-12-11",
+          "prevista": "2026-12-10",
           "emitida": null
         }
       },
@@ -22460,7 +23041,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-16",
+          "prevista": "2026-12-15",
           "emitida": null
         },
         "d28": {
@@ -22519,7 +23100,7 @@
         "3039786"
       ],
       "reinicios": 0,
-      "status": "ativa",
+      "status": "concluida",
       "etapas": {
         "d1": {
           "prevista": "2026-10-30",
@@ -22553,7 +23134,7 @@
         },
         "d28": {
           "prevista": "2026-12-10",
-          "emitida": null
+          "emitida": "2026-12-08"
         }
       },
       "amostra_base": {
@@ -23282,7 +23863,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-17",
+          "prevista": "2026-12-16",
           "emitida": null
         },
         "d28": {
@@ -23342,7 +23923,7 @@
           "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-18",
+          "prevista": "2026-12-17",
           "emitida": null
         }
       },
@@ -23402,7 +23983,7 @@
         "3907693"
       ],
       "reinicios": 1,
-      "status": "ativa",
+      "status": "concluida",
       "etapas": {
         "d1": {
           "prevista": "2026-11-11",
@@ -23418,8 +23999,8 @@
           "emitida": "2026-12-04"
         },
         "d28": {
-          "prevista": "2026-12-14",
-          "emitida": null
+          "prevista": "2026-12-10",
+          "emitida": "2026-12-08"
         }
       },
       "amostra_base": {
@@ -23534,7 +24115,7 @@
           "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-18",
+          "prevista": "2026-12-17",
           "emitida": null
         }
       },
@@ -24070,7 +24651,7 @@
           ]
         },
         "d28": {
-          "prevista": "2026-12-14",
+          "prevista": "2026-12-11",
           "emitida": null
         }
       },
@@ -24097,131 +24678,62 @@
     "Legislação Tributária Estadual||ICMS-AL — fiscalização e presunções de omissão": {
       "materia": "Legislação Tributária Estadual",
       "assunto": "ICMS-AL — fiscalização e presunções de omissão",
-      "data_base": "2026-11-03",
+      "data_base": "2026-12-07",
       "cadeia_completa": true,
       "alvos_origem": [
-        "SIM:AL12:Q1-19:6",
-        "SIM:AL12:Q1-19:16",
-        "SIM:AL12:Q1-19:9",
-        "SIM:AL12:Q1-19:14",
-        "SIM:AL12:Q1-19:15"
+        "4279406",
+        "4272231",
+        "4279412"
       ],
       "reinicios": 0,
-      "status": "concluida",
+      "status": "ativa",
       "etapas": {
         "d1": {
-          "prevista": "2026-11-04",
-          "emitida": "2026-11-04"
+          "prevista": "2026-12-08",
+          "emitida": "2026-12-08"
         },
         "d6": {
-          "prevista": "2026-11-09",
-          "emitida": "2026-11-09",
+          "prevista": "2026-12-11",
+          "emitida": null,
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-11-27",
-          "emitida": "2026-11-27"
+          "prevista": "2026-12-18",
+          "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-04",
-          "emitida": "2026-12-01"
+          "prevista": "2026-12-18",
+          "emitida": null
         }
       },
-      "origem": "simulado",
-      "topico": 156,
       "amostra_base": {
         "itens": {
-          "SIM:AL12:Q1-19:1": [
+          "4272231": [
+            true,
+            true,
+            "E"
+          ],
+          "4272242": [
+            true,
+            false,
+            "E"
+          ],
+          "4279413": [
             true,
             false,
             "C"
           ],
-          "SIM:AL12:Q1-19:2": [
-            true,
+          "4279406": [
+            false,
             false,
             "E"
           ],
-          "SIM:AL12:Q1-19:3": [
-            true,
-            false,
-            "C"
-          ],
-          "SIM:AL12:Q1-19:4": [
-            true,
-            false,
-            "E"
-          ],
-          "SIM:AL12:Q1-19:5": [
-            true,
-            false,
-            "C"
-          ],
-          "SIM:AL12:Q1-19:6": [
-            false,
-            false,
-            "C"
-          ],
-          "SIM:AL12:Q1-19:7": [
-            true,
-            false,
-            "E"
-          ],
-          "SIM:AL12:Q1-19:8": [
-            true,
-            false,
-            "C"
-          ],
-          "SIM:AL12:Q1-19:9": [
+          "4279412": [
             true,
             true,
             "E"
           ],
-          "SIM:AL12:Q1-19:10": [
-            true,
-            false,
-            "E"
-          ],
-          "SIM:AL12:Q1-19:11": [
-            true,
-            false,
-            "E"
-          ],
-          "SIM:AL12:Q1-19:12": [
-            true,
-            false,
-            "C"
-          ],
-          "SIM:AL12:Q1-19:13": [
-            true,
-            false,
-            "E"
-          ],
-          "SIM:AL12:Q1-19:14": [
-            true,
-            true,
-            "E"
-          ],
-          "SIM:AL12:Q1-19:15": [
-            true,
-            true,
-            "E"
-          ],
-          "SIM:AL12:Q1-19:16": [
-            false,
-            false,
-            "C"
-          ],
-          "SIM:AL12:Q1-19:17": [
-            true,
-            false,
-            "E"
-          ],
-          "SIM:AL12:Q1-19:18": [
-            true,
-            false,
-            "C"
-          ],
-          "SIM:AL12:Q1-19:19": [
+          "4279411": [
             true,
             false,
             "C"
@@ -24383,7 +24895,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-08",
+          "prevista": "2026-12-09",
           "emitida": null,
           "grade_sem_teste": [
             {
@@ -24394,7 +24906,7 @@
           ]
         },
         "d28": {
-          "prevista": "2026-12-11",
+          "prevista": "2026-12-10",
           "emitida": null
         }
       },
@@ -24606,7 +25118,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-17",
+          "prevista": "2026-12-16",
           "emitida": null
         },
         "d28": {
@@ -24759,7 +25271,7 @@
           ]
         },
         "d28": {
-          "prevista": "2026-12-14",
+          "prevista": "2026-12-11",
           "emitida": null
         }
       },
@@ -25616,11 +26128,11 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-08",
+          "prevista": "2026-12-09",
           "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-11",
+          "prevista": "2026-12-10",
           "emitida": null
         }
       },
@@ -25952,7 +26464,7 @@
           }
         },
         "d14": {
-          "prevista": "2026-12-08",
+          "prevista": "2026-12-09",
           "emitida": null
         },
         "d28": {
@@ -26244,11 +26756,11 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-08",
+          "prevista": "2026-12-09",
           "emitida": null
         },
         "d28": {
-          "prevista": "2026-12-11",
+          "prevista": "2026-12-10",
           "emitida": null
         }
       },
@@ -26480,7 +26992,7 @@
         "SIM:AF15:Q1-23:7"
       ],
       "reinicios": 1,
-      "status": "ativa",
+      "status": "concluida",
       "etapas": {
         "d1": {
           "prevista": "2026-11-13",
@@ -26503,8 +27015,8 @@
           ]
         },
         "d28": {
-          "prevista": "2026-12-14",
-          "emitida": null
+          "prevista": "2026-12-11",
+          "emitida": "2026-12-08"
         }
       },
       "amostra_base": {
@@ -26667,7 +27179,14 @@
               "2026-12-09",
               "2026-12-10"
             ],
-            "desde": "2026-11-30"
+            "desde": "2026-11-30",
+            "itens": {
+              "4278158": [
+                false,
+                false,
+                "C"
+              ]
+            }
           }
         },
         "d28": {
@@ -26857,7 +27376,7 @@
           ]
         },
         "d14": {
-          "prevista": "2026-12-17",
+          "prevista": "2026-12-16",
           "emitida": null
         },
         "d28": {
@@ -27898,7 +28417,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-17",
+          "prevista": "2026-12-16",
           "emitida": null
         },
         "d28": {
@@ -28224,7 +28743,7 @@
           }
         },
         "d14": {
-          "prevista": "2026-12-15",
+          "prevista": "2026-12-14",
           "emitida": null
         },
         "d28": {
@@ -28633,7 +29152,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-15",
+          "prevista": "2026-12-14",
           "emitida": null
         },
         "d28": {
@@ -29066,7 +29585,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-15",
+          "prevista": "2026-12-14",
           "emitida": null
         },
         "d28": {
@@ -29175,7 +29694,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-15",
+          "prevista": "2026-12-14",
           "emitida": null
         },
         "d28": {
@@ -29276,7 +29795,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-16",
+          "prevista": "2026-12-15",
           "emitida": null
         },
         "d28": {
@@ -30222,7 +30741,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-18",
+          "prevista": "2026-12-15",
           "emitida": null
         },
         "d28": {
@@ -30289,7 +30808,7 @@
           "resultado": null
         },
         "d14": {
-          "prevista": "2026-12-18",
+          "prevista": "2026-12-14",
           "emitida": null
         },
         "d28": {
@@ -30534,7 +31053,7 @@
         },
         "d6": {
           "prevista": "2026-12-08",
-          "emitida": null,
+          "emitida": "2026-12-08",
           "resultado": null
         },
         "d14": {
@@ -32791,29 +33310,22 @@
     "TI - Ciência de Dados e Inteligência Artificial||ETL (Extração, Transformação e Carga)": {
       "materia": "TI - Ciência de Dados e Inteligência Artificial",
       "assunto": "ETL (Extração, Transformação e Carga)",
-      "data_base": "2026-12-01",
+      "data_base": "2026-12-07",
       "cadeia_completa": true,
       "alvos_origem": [
-        "3827949",
-        "3857591",
-        "3076527",
-        "3324087",
-        "3008020",
-        "2639314",
-        "2013413",
-        "3406164",
-        "3076533"
+        "SIM:RD03:Q1-25:15",
+        "SIM:RD03:Q1-25:17"
       ],
-      "reinicios": 0,
+      "reinicios": 1,
       "status": "ativa",
       "etapas": {
         "d1": {
-          "prevista": "2026-12-01",
-          "emitida": "2026-12-01"
+          "prevista": "2026-12-08",
+          "emitida": "2026-12-08"
         },
         "d6": {
-          "prevista": "2026-12-07",
-          "emitida": "2026-12-07",
+          "prevista": "2026-12-11",
+          "emitida": null,
           "resultado": null
         },
         "d14": {
@@ -32827,207 +33339,42 @@
       },
       "amostra_base": {
         "itens": {
-          "1509490": [
+          "SIM:RD03:Q1-25:1": [
             true,
             false,
             "E"
           ],
-          "2637843": [
+          "SIM:RD03:Q1-25:3": [
             true,
             false,
             "C"
           ],
-          "3406164": [
-            true,
-            true,
-            "E"
-          ],
-          "3041177": [
+          "SIM:RD03:Q1-25:9": [
             true,
             false,
             "C"
           ],
-          "3827949": [
-            false,
-            true,
-            "E"
-          ],
-          "2639311": [
-            true,
-            false,
-            "C"
-          ],
-          "3857591": [
-            false,
-            false,
-            "C"
-          ],
-          "3433991": [
-            true,
-            false,
-            "C"
-          ],
-          "2877393": [
+          "SIM:RD03:Q1-25:11": [
             true,
             false,
             "E"
           ],
-          "3076533": [
-            true,
-            true,
-            "C"
-          ],
-          "3076527": [
+          "SIM:RD03:Q1-25:15": [
             false,
             false,
             "C"
           ],
-          "3259911": [
-            true,
-            false,
-            "C"
-          ],
-          "3324087": [
-            false,
-            false,
-            "E"
-          ],
-          "2589537": [
-            true,
-            false,
-            "E"
-          ],
-          "3872535": [
-            true,
-            false,
-            "D"
-          ],
-          "3406165": [
-            true,
-            false,
-            "C"
-          ],
-          "2639276": [
-            true,
-            false,
-            "C"
-          ],
-          "3008020": [
-            false,
-            true,
-            "C"
-          ],
-          "3250649": [
-            true,
-            false,
-            "C"
-          ],
-          "2854396": [
-            true,
-            false,
-            "E"
-          ],
-          "3970274": [
-            true,
-            false,
-            "E"
-          ],
-          "2854397": [
-            true,
-            false,
-            "E"
-          ],
-          "2157884": [
-            true,
-            false,
-            "E"
-          ],
-          "2639312": [
-            true,
-            false,
-            "C"
-          ],
-          "3828093": [
-            true,
-            false,
-            "C"
-          ],
-          "3186912": [
-            true,
-            false,
-            "E"
-          ],
-          "3076543": [
-            true,
-            false,
-            "C"
-          ],
-          "3842002": [
-            true,
-            false,
-            "C"
-          ],
-          "2841587": [
-            true,
-            false,
-            "C"
-          ],
-          "3663364": [
-            true,
-            false,
-            "E"
-          ],
-          "2876047": [
-            true,
-            false,
-            "C"
-          ],
-          "2639314": [
+          "SIM:RD03:Q1-25:17": [
             false,
             false,
             "C"
           ],
-          "3076536": [
-            true,
-            false,
-            "E"
-          ],
-          "2781554": [
-            true,
-            false,
-            "E"
-          ],
-          "2013413": [
-            false,
-            false,
-            "E"
-          ],
-          "3076539": [
-            true,
-            false,
-            "E"
-          ],
-          "3400218": [
-            true,
-            false,
-            "B"
-          ],
-          "2603862": [
-            true,
-            false,
-            "E"
-          ],
-          "2775872": [
+          "SIM:RD03:Q1-25:19": [
             true,
             false,
             "C"
           ],
-          "3206824": [
-            true,
-            false,
-            "E"
-          ],
-          "2874342": [
+          "SIM:RD03:Q1-25:24": [
             true,
             false,
             "C"
@@ -33238,7 +33585,7 @@
         "3495802"
       ],
       "reinicios": 0,
-      "status": "ativa",
+      "status": "concluida",
       "etapas": {
         "d1": {
           "prevista": "2026-12-01",
@@ -33247,15 +33594,40 @@
         "d6": {
           "prevista": "2026-12-07",
           "emitida": "2026-12-07",
-          "resultado": null
+          "resultado": {
+            "pct": 100,
+            "saldo": 100,
+            "questoes": 8,
+            "limiar_saldo": 70,
+            "aprovada": true,
+            "data": "2026-12-07",
+            "fonte": "resultado_simulado_RD03_2026-12-07.json",
+            "dirigido": true,
+            "fracao_me": 0.0,
+            "chance_base": 0.5
+          }
         },
         "d14": {
           "prevista": "2026-12-18",
-          "emitida": null
+          "emitida": "dispensada",
+          "dispensa": {
+            "data": "2026-12-08",
+            "dominio_d6": 100,
+            "questoes_d6": 8,
+            "modo_d6": "bateria",
+            "medida_em": "d6"
+          }
         },
         "d28": {
           "prevista": "2026-12-18",
-          "emitida": null
+          "emitida": "dispensada",
+          "dispensa": {
+            "data": "2026-12-08",
+            "dominio_d6": 100,
+            "questoes_d6": 8,
+            "modo_d6": "bateria",
+            "medida_em": "d6"
+          }
         }
       },
       "amostra_base": {
@@ -33453,7 +33825,18 @@
         "d6": {
           "prevista": "2026-12-07",
           "emitida": "2026-12-07",
-          "resultado": null
+          "resultado": {
+            "pct": 100,
+            "saldo": 100,
+            "questoes": 3,
+            "limiar_saldo": 60,
+            "aprovada": true,
+            "data": "2026-12-07",
+            "fonte": "resultado_simulado_RD03_2026-12-07.json",
+            "dirigido": true,
+            "fracao_me": 0.0,
+            "chance_base": 0.5
+          }
         },
         "d14": {
           "prevista": "2026-12-15",
@@ -33565,7 +33948,18 @@
         "d6": {
           "prevista": "2026-12-07",
           "emitida": "2026-12-07",
-          "resultado": null
+          "resultado": {
+            "pct": 100,
+            "saldo": 100,
+            "questoes": 4,
+            "limiar_saldo": 60,
+            "aprovada": true,
+            "data": "2026-12-07",
+            "fonte": "resultado_simulado_RD03_2026-12-07.json",
+            "dirigido": true,
+            "fracao_me": 0.0,
+            "chance_base": 0.5
+          }
         },
         "d14": {
           "prevista": "2026-12-15",
@@ -33693,7 +34087,7 @@
         },
         "d6": {
           "prevista": "2026-12-08",
-          "emitida": null,
+          "emitida": "2026-12-08",
           "resultado": null
         },
         "d14": {
@@ -33745,7 +34139,7 @@
         },
         "d6": {
           "prevista": "2026-12-08",
-          "emitida": null,
+          "emitida": "2026-12-08",
           "resultado": null
         },
         "d14": {
@@ -33834,7 +34228,7 @@
         },
         "d6": {
           "prevista": "2026-12-08",
-          "emitida": null,
+          "emitida": "2026-12-08",
           "resultado": null
         },
         "d14": {
@@ -34008,7 +34402,7 @@
         },
         "d6": {
           "prevista": "2026-12-08",
-          "emitida": null,
+          "emitida": "2026-12-08",
           "resultado": null
         },
         "d14": {
@@ -34225,7 +34619,7 @@
         },
         "d6": {
           "prevista": "2026-12-08",
-          "emitida": null,
+          "emitida": "2026-12-08",
           "resultado": null
         },
         "d14": {
@@ -34325,7 +34719,7 @@
         },
         "d6": {
           "prevista": "2026-12-08",
-          "emitida": null,
+          "emitida": "2026-12-08",
           "resultado": null
         },
         "d14": {
@@ -34408,7 +34802,7 @@
         },
         "d6": {
           "prevista": "2026-12-08",
-          "emitida": null,
+          "emitida": "2026-12-08",
           "resultado": null
         },
         "d14": {
@@ -34969,7 +35363,17 @@
         "d6": {
           "prevista": "2026-12-11",
           "emitida": null,
-          "resultado": null
+          "resultado": null,
+          "grade": {
+            "semana": 14,
+            "via": "p1",
+            "dias": [
+              "2026-12-08",
+              "2026-12-09",
+              "2026-12-11"
+            ],
+            "desde": "2026-12-08"
+          }
         },
         "d14": {
           "prevista": "2026-12-18",
@@ -35179,189 +35583,416 @@
           ]
         }
       }
+    },
+    "Auditoria Privada||Fraude e Erro (Auditoria)": {
+      "materia": "Auditoria Privada",
+      "assunto": "Fraude e Erro (Auditoria)",
+      "data_base": "2026-12-08",
+      "cadeia_completa": true,
+      "alvos_origem": [
+        "2151431",
+        "2520904",
+        "3039482"
+      ],
+      "reinicios": 0,
+      "status": "ativa",
+      "etapas": {
+        "d1": {
+          "prevista": "2026-12-08",
+          "emitida": "2026-12-08"
+        },
+        "d6": {
+          "prevista": "2026-12-14",
+          "emitida": null,
+          "resultado": null
+        },
+        "d14": {
+          "prevista": "2026-12-18",
+          "emitida": null
+        },
+        "d28": {
+          "prevista": "2026-12-18",
+          "emitida": null
+        }
+      },
+      "amostra_base": {
+        "itens": {
+          "1942575": [
+            true,
+            false,
+            "A"
+          ],
+          "1942577": [
+            true,
+            false,
+            "D"
+          ],
+          "2151431": [
+            false,
+            false,
+            "C"
+          ],
+          "2520904": [
+            false,
+            false,
+            "E"
+          ],
+          "2759705": [
+            true,
+            false,
+            "E"
+          ],
+          "3039475": [
+            true,
+            false,
+            "E"
+          ],
+          "3039480": [
+            true,
+            false,
+            "C"
+          ],
+          "3039482": [
+            false,
+            false,
+            "E"
+          ],
+          "3039483": [
+            true,
+            false,
+            "E"
+          ],
+          "3039621": [
+            true,
+            false,
+            "C"
+          ],
+          "3039846": [
+            true,
+            false,
+            "C"
+          ],
+          "3240939": [
+            true,
+            false,
+            "C"
+          ],
+          "3240953": [
+            true,
+            false,
+            "E"
+          ],
+          "3322672": [
+            true,
+            false,
+            "E"
+          ],
+          "3400446": [
+            true,
+            false,
+            "C"
+          ],
+          "3400458": [
+            true,
+            false,
+            "A"
+          ],
+          "3455382": [
+            true,
+            false,
+            "E"
+          ],
+          "3683699": [
+            true,
+            false,
+            "E"
+          ],
+          "3883367": [
+            true,
+            false,
+            "C"
+          ]
+        }
+      }
+    },
+    "TI - Ciência de Dados e Inteligência Artificial||Deep Learning": {
+      "materia": "TI - Ciência de Dados e Inteligência Artificial",
+      "assunto": "Deep Learning",
+      "data_base": "2026-12-08",
+      "cadeia_completa": true,
+      "alvos_origem": [],
+      "reinicios": 0,
+      "status": "concluida",
+      "etapas": {
+        "d1": {
+          "prevista": "2026-12-08",
+          "emitida": null
+        },
+        "d6": {
+          "prevista": "2026-12-14",
+          "emitida": "dispensada",
+          "resultado": {
+            "aprovada": true,
+            "modo": "pass",
+            "saldo": 100,
+            "questoes": 3,
+            "palpites": 0,
+            "limiar_saldo": 80,
+            "data": "2026-12-08",
+            "fonte": "amostra de origem (pass por dominio)"
+          },
+          "dispensa": {
+            "data": "2026-12-08",
+            "motivo": "pass",
+            "dominio_origem": 100,
+            "questoes_origem": 3
+          }
+        },
+        "d14": {
+          "prevista": "2026-12-18",
+          "emitida": "dispensada",
+          "dispensa": {
+            "data": "2026-12-08",
+            "motivo": "pass",
+            "dominio_origem": 100,
+            "questoes_origem": 3
+          }
+        },
+        "d28": {
+          "prevista": "2026-12-18",
+          "emitida": "dispensada",
+          "dispensa": {
+            "data": "2026-12-08",
+            "motivo": "pass",
+            "dominio_origem": 100,
+            "questoes_origem": 3
+          }
+        }
+      },
+      "amostra_base": {
+        "itens": {
+          "3253796": [
+            true,
+            false,
+            "A"
+          ],
+          "3970731": [
+            true,
+            false,
+            "C"
+          ],
+          "3966255": [
+            true,
+            false,
+            "C"
+          ]
+        }
+      }
+    },
+    "TI - Ciência de Dados e Inteligência Artificial||LLM (Large Language Models)": {
+      "materia": "TI - Ciência de Dados e Inteligência Artificial",
+      "assunto": "LLM (Large Language Models)",
+      "data_base": "2026-12-08",
+      "cadeia_completa": true,
+      "alvos_origem": [],
+      "reinicios": 0,
+      "status": "concluida",
+      "etapas": {
+        "d1": {
+          "prevista": "2026-12-08",
+          "emitida": null
+        },
+        "d6": {
+          "prevista": "2026-12-14",
+          "emitida": "dispensada",
+          "resultado": {
+            "aprovada": true,
+            "modo": "pass",
+            "saldo": 100,
+            "questoes": 3,
+            "palpites": 0,
+            "limiar_saldo": 80,
+            "data": "2026-12-08",
+            "fonte": "amostra de origem (pass por dominio)"
+          },
+          "dispensa": {
+            "data": "2026-12-08",
+            "motivo": "pass",
+            "dominio_origem": 100,
+            "questoes_origem": 3
+          }
+        },
+        "d14": {
+          "prevista": "2026-12-18",
+          "emitida": "dispensada",
+          "dispensa": {
+            "data": "2026-12-08",
+            "motivo": "pass",
+            "dominio_origem": 100,
+            "questoes_origem": 3
+          }
+        },
+        "d28": {
+          "prevista": "2026-12-18",
+          "emitida": "dispensada",
+          "dispensa": {
+            "data": "2026-12-08",
+            "motivo": "pass",
+            "dominio_origem": 100,
+            "questoes_origem": 3
+          }
+        }
+      },
+      "amostra_base": {
+        "itens": {
+          "3857585": [
+            true,
+            false,
+            "C"
+          ],
+          "3962971": [
+            true,
+            false,
+            "C"
+          ],
+          "3823561": [
+            true,
+            false,
+            "E"
+          ]
+        }
+      }
     }
   },
   "ultima_fila": {
-    "data": "2026-12-07",
+    "data": "2026-12-08",
     "itens": [
       [
-        "AFO, Direito Financeiro e Contabilidade Pública||Classificação da Despesa Orçamentária",
-        "d28"
+        "AFO, Direito Financeiro e Contabilidade Pública||Classificação da Receita por Identificador de Resultado Primário",
+        "d6"
+      ],
+      [
+        "AFO, Direito Financeiro e Contabilidade Pública||Da Destinação de Recursos para o Setor Privado (arts. 26 a 28 da LRF)",
+        "d6"
       ],
       [
         "AFO, Direito Financeiro e Contabilidade Pública||Da Receita Pública (arts. 11 a 14 da LRF)",
-        "d14"
+        "d28"
+      ],
+      [
+        "AFO, Direito Financeiro e Contabilidade Pública||Das Transferências Voluntárias (art. 25 da LRF)",
+        "d6"
       ],
       [
         "AFO, Direito Financeiro e Contabilidade Pública||Definições, Limites e Recondução da Dívida (arts. 29 a 31 da LRF)",
-        "d14"
-      ],
-      [
-        "AFO, Direito Financeiro e Contabilidade Pública||Demonstração das Variações Patrimoniais (DVP)",
-        "d6"
-      ],
-      [
-        "AFO, Direito Financeiro e Contabilidade Pública||Disposições Preliminares (arts. 1º e 2º da LRF)",
         "d28"
       ],
       [
-        "AFO, Direito Financeiro e Contabilidade Pública||Gestão Patrimonial (arts. 43 a 47 da LRF)",
-        "d1"
+        "AFO, Direito Financeiro e Contabilidade Pública||Operações de Crédito (arts. 32 a 39 da LRF)",
+        "d6"
       ],
       [
         "AFO, Direito Financeiro e Contabilidade Pública||PPA - Plano Plurianual (CF/1988 e Lei nº 4.320/1964)",
-        "d14"
-      ],
-      [
-        "AFO, Direito Financeiro e Contabilidade Pública||Princípios Orçamentários",
         "d28"
       ],
       [
-        "Auditoria Fiscal||Informações Gerais sobre a EFD-ICMS/IPI",
-        "d1"
+        "AFO, Direito Financeiro e Contabilidade Pública||Tópicos Mesclados e Demais Temas da Lei nº 4.320/1964",
+        "d6"
+      ],
+      [
+        "Auditoria Fiscal||MOC NF-e 7.0 — contingência (SVC-AN, SVC-RS, EPEC, FS-DA)",
+        "d28"
       ],
       [
         "Auditoria Fiscal||Tabela CFOP — gramática do 1º dígito",
-        "d14"
-      ],
-      [
-        "Contabilidade Geral||Ativos Intangíveis (CPC 04, Lei 6.404)",
-        "d6"
-      ],
-      [
-        "Contabilidade Geral||CPC 16 - Tratamento Contábil para os Estoques",
         "d28"
+      ],
+      [
+        "Auditoria Privada||Fraude e Erro (Auditoria)",
+        "d1"
       ],
       [
         "Contabilidade Geral||Demonstração de Fluxo de Caixa (DFC - CPC 03, Lei 6.404, art. 188, I)",
+        "d28"
+      ],
+      [
+        "Direito Administrativo (Doutrina e Leis Federais)||Conceitos e Características dos Contratos Administrativos. Formalização dos Contratos (arts. 89 a 95 da Lei nº 14.133/2021)",
         "d14"
       ],
       [
-        "Contabilidade Geral||Escrituração Fiscal e Outras Questões Tributárias",
-        "d28"
-      ],
-      [
-        "Contabilidade Geral||Redução ao Valor Recuperável de Ativos (CPC 01, Lei 6.404, art. 183, §3º, I)",
+        "Direito Administrativo (Doutrina e Leis Federais)||Execução dos Contratos (arts. 115 a art. 123 da Lei nº 14.133/2021)",
         "d6"
       ],
       [
-        "Direito Administrativo (Doutrina e Leis Federais)||Disposições Setoriais, Compras, Serviços (arts. 40 a 52 da Lei nº 14.133/2021)",
-        "d28"
+        "Direito Administrativo (Doutrina e Leis Federais)||Infrações e Sanções Administrativas (arts. 155 a 163 da Lei nº 14.133/2021)",
+        "d6"
       ],
       [
-        "Direito Administrativo (Doutrina e Leis Federais)||Instrumentos Auxiliares (arts. 78 a 88 da Lei nº 14.133/2021)",
-        "d28"
-      ],
-      [
-        "Direito Administrativo (Doutrina e Leis Federais)||Objetivos, Fases e Formalidades (arts. 11 a 17 da Lei nº 14.133/2021)",
-        "d28"
-      ],
-      [
-        "Direito Constitucional (CF/1988 e Doutrina)||Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)",
-        "d28"
-      ],
-      [
-        "Direito Constitucional (CF/1988 e Doutrina)||Eficácia das Normas Constitucionais",
-        "d28"
-      ],
-      [
-        "Direito Penal||Jurisprudência sobre Crimes Praticados por Particular contra a Administração em Geral",
-        "d28"
-      ],
-      [
-        "Direito Tributário||Imposto sobre Propriedade Territorial Rural - ITR",
-        "d1"
-      ],
-      [
-        "Direito Tributário||Jurisprudência dos Tribunais Superiores sobre Obrigação Tributária",
-        "d28"
-      ],
-      [
-        "Direito Tributário||Responsabilidade Tributária (arts. 128 a 138 do CTN)",
-        "d28"
+        "Direito Constitucional (CF/1988 e Doutrina)||Da Organização Político-Administrativa (arts. 18 e 19 da CF/1988)",
+        "d14"
       ],
       [
         "Economia e Finanças Públicas||Concorrência Perfeita",
+        "d1"
+      ],
+      [
+        "Economia e Finanças Públicas||Política Monetária",
         "d28"
       ],
       [
-        "Economia e Finanças Públicas||Monopólio",
+        "Estatística||Eventos Independentes e Eventos Mutuamente Excludentes",
         "d28"
       ],
       [
-        "Estatística||Problemas Introdutórios de Probabilidade: Eventos Equiprováveis e Abordagem Frequentista",
+        "Legislação Tributária Estadual||ICMS-AL — fiscalização e presunções de omissão",
+        "d1"
+      ],
+      [
+        "Legislação Tributária Estadual||ICMS/AL — alíquotas (art. 17)",
+        "d28"
+      ],
+      [
+        "Legislação Tributária Estadual||ITCD — incidência, doação, usufruto e competência",
+        "d28"
+      ],
+      [
+        "Legislação Tributária Federal||Da Não Cumulatividade (arts. 47 a 56 da LC nº 214/2025)",
         "d6"
       ],
       [
-        "Legislação Tributária Estadual||ICMS-AL — isenções e os novos arts. 4º-D, 4º-E e 4º-F",
-        "d28"
-      ],
-      [
-        "Legislação Tributária Federal||Da Devolução Personalizada do IBS e da CBS (Cashback) e da Cesta Básica Nacional de Alimentos (arts. 112 a 125 da LC nº 214/2025)",
-        "d28"
-      ],
-      [
-        "Legislação Tributária Federal||Da Operacionalização do IBS e da CBS (arts. 58 a 62 da LC nº 214/2025)",
-        "d28"
-      ],
-      [
-        "Legislação Tributária Federal||Da Sujeição Passiva (arts. 21 a 26 da LC nº 214/2025)",
-        "d14"
-      ],
-      [
-        "Legislação Tributária Federal||Do Local da Operação (art. 11 da LC nº 214/2025)",
-        "d28"
-      ],
-      [
-        "Legislação Tributária dos Estados e do Distrito Federal||Lei Estadual nº 6.555/2004 - IPVA (AL)",
-        "d28"
-      ],
-      [
-        "Matemática Financeira||Desconto Simples e Cálculo de Taxa Efetiva",
-        "d28"
-      ],
-      [
-        "Matemática Financeira||Juros Exatos, Bancários e Comerciais",
-        "d28"
-      ],
-      [
-        "Matemática Financeira||Renda Uniforme no Regime Simples",
+        "Reforma Tributária||Apuração assistida",
         "d1"
       ],
       [
-        "Matemática Financeira||Taxa Interna de Retorno (TIR) e Taxa Mínima de Atratividade (TMA)",
-        "d28"
-      ],
-      [
-        "Reforma Tributária||DeRE, NF-ABI, NFAg, BP-e Aéreo e NF-e Gás",
+        "Reforma Tributária||Tabela cCredPres — crédito presumido",
         "d1"
       ],
       [
-        "TI - Banco de Dados||Consultas e Comandos em SQL",
-        "d1"
-      ],
-      [
-        "TI - Ciência de Dados e Inteligência Artificial||Business Intelligence e Analytics",
-        "d1"
+        "Reforma Tributária||Transição IBS/CBS/ICMS — calendário 2026-2033",
+        "d6"
       ],
       [
         "TI - Ciência de Dados e Inteligência Artificial||ETL (Extração, Transformação e Carga)",
-        "d6"
-      ],
-      [
-        "TI - Ciência de Dados e Inteligência Artificial||Modelagem Dimensional",
-        "d14"
-      ],
-      [
-        "TI - Ciência de Dados e Inteligência Artificial||Processamento de Linguagem Natural (IA)",
         "d1"
       ],
       [
-        "TI - Segurança da Informação||DevSecOps",
+        "TI - Ciência de Dados e Inteligência Artificial||Modelagem Dimensional",
+        "d1"
+      ],
+      [
+        "TI - Ciência de Dados e Inteligência Artificial||Treinamento e Avaliação de Modelos",
+        "d1"
+      ],
+      [
+        "TI - Desenvolvimento de Sistemas||JSON (JavaScript Object Notation)",
+        "d6"
+      ],
+      [
+        "TI - Segurança da Informação||Gestão de Continuidade de Negócio (NBR ISO/IEC 15999-1, 15999-2, 27002, 22313, etc.)",
         "d28"
       ]
     ],
-    "confirmada": "2026-12-07"
+    "confirmada": "2026-12-08"
   },
   "leituras": {
     "2026-09-14||LC 214, arts. 38-56 — não cumulatividade, apropriação e utilização de créditos": {
