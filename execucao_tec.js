@@ -1,6 +1,6 @@
 // Gerado por 06_Scripts/desempenho_assuntos.py - NAO editar a mao.
 window.EXEC_TEC = {
-  "gerado_em": "2026-12-09T08:05:19",
+  "gerado_em": "2026-12-09T10:38:55",
   "fonte": "07_TEC/TEC_Captura/tec_registros_*.json + resultado_simulado_*.json (id/assunto -> topicId por 04_Dados/mapa_topicos_tec.json)",
   "por_topico": {
     "455": {
@@ -1483,7 +1483,7 @@ window.EXEC_TEC = {
     },
     "143": {
       "qr": 24,
-      "qa": 16,
+      "qa": 17,
       "d0": "2026-10-09",
       "d1": "2026-12-07",
       "dias": [
@@ -9291,7 +9291,7 @@ window.EXEC_TEC = {
       "data": "2026-12-05",
       "id": 143,
       "qr": 2,
-      "qa": 0
+      "qa": 1
     },
     {
       "data": "2026-12-05",
