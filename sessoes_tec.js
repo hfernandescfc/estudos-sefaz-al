@@ -1,6 +1,6 @@
 // Gerado por 06_Scripts/gerar_sessoes_tec.py - NAO editar a mao.
 window.SESSOES_TEC = {
- "gerado_em": "2026-12-09T10:38:56",
+ "gerado_em": "2026-12-10T08:19:48",
  "fonte": "07_TEC/TEC_Captura/tec_registros_*.json (1 sessão por dia+assunto) + resultado_simulado_*.json (1 sessão por simulado+dia+matéria)",
  "sessoes": [
   {
@@ -10142,6 +10142,174 @@ window.SESSOES_TEC = {
    "qResolvidas": 39,
    "qAcertadas": 35,
    "obs": "Simulado RD04 (Q1-39) cronometrado"
+  },
+  {
+   "uid": "SIM~AF17~2026-12-09~AUDFIS",
+   "origem": "simulado",
+   "data": "2026-12-09",
+   "mat": "AUDFIS",
+   "topicId": null,
+   "assuntoLivre": "Simulado AF17 — AUDFIS",
+   "minutos": 4,
+   "qResolvidas": 11,
+   "qAcertadas": 7,
+   "obs": "Simulado AF17 (Q1-11) cronometrado"
+  },
+  {
+   "uid": "SIM~AF25~2026-12-09~AUDFIS",
+   "origem": "simulado",
+   "data": "2026-12-09",
+   "mat": "AUDFIS",
+   "topicId": null,
+   "assuntoLivre": "Simulado AF25 — AUDFIS",
+   "minutos": 14,
+   "qResolvidas": 20,
+   "qAcertadas": 17,
+   "obs": "Simulado AF25 (Q1-20) cronometrado"
+  },
+  {
+   "uid": "SIM~AL30~2026-12-09~LEGAL",
+   "origem": "simulado",
+   "data": "2026-12-09",
+   "mat": "LEGAL",
+   "topicId": null,
+   "assuntoLivre": "Simulado AL30 — LEGAL",
+   "minutos": 9,
+   "qResolvidas": 14,
+   "qAcertadas": 7,
+   "obs": "Simulado AL30 (Q1-14) cronometrado"
+  },
+  {
+   "uid": "SIM~AL31~2026-12-09~LEGAL",
+   "origem": "simulado",
+   "data": "2026-12-09",
+   "mat": "LEGAL",
+   "topicId": null,
+   "assuntoLivre": "Simulado AL31 — LEGAL",
+   "minutos": 3,
+   "qResolvidas": 13,
+   "qAcertadas": 9,
+   "obs": "Simulado AL31 (Q1-13) cronometrado"
+  },
+  {
+   "uid": "SIM~RD05~2026-12-09~RD",
+   "origem": "simulado",
+   "data": "2026-12-09",
+   "mat": "RD",
+   "topicId": null,
+   "assuntoLivre": "Simulado RD05 — RD",
+   "minutos": 12,
+   "qResolvidas": 63,
+   "qAcertadas": 46,
+   "obs": "Simulado RD05 (Q1-63) cronometrado"
+  },
+  {
+   "uid": "TEC~2026-12-09~26",
+   "origem": "tec",
+   "data": "2026-12-09",
+   "mat": "INFRA",
+   "topicId": "26",
+   "assuntoLivre": "",
+   "minutos": 11,
+   "qResolvidas": 33,
+   "qAcertadas": 26,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-09~270",
+   "origem": "tec",
+   "data": "2026-12-09",
+   "mat": "FINPUB",
+   "topicId": "270",
+   "assuntoLivre": "",
+   "minutos": 2,
+   "qResolvidas": 11,
+   "qAcertadas": 10,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-09~290",
+   "origem": "tec",
+   "data": "2026-12-09",
+   "mat": "FINPUB",
+   "topicId": "290",
+   "assuntoLivre": "",
+   "minutos": 1,
+   "qResolvidas": 6,
+   "qAcertadas": 4,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-09~311",
+   "origem": "tec",
+   "data": "2026-12-09",
+   "mat": "FINPUB",
+   "topicId": "311",
+   "assuntoLivre": "",
+   "minutos": 1,
+   "qResolvidas": 3,
+   "qAcertadas": 2,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-09~390",
+   "origem": "tec",
+   "data": "2026-12-09",
+   "mat": "DADM",
+   "topicId": "390",
+   "assuntoLivre": "",
+   "minutos": 5,
+   "qResolvidas": 15,
+   "qAcertadas": 12,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-09~405",
+   "origem": "tec",
+   "data": "2026-12-09",
+   "mat": "DADM",
+   "topicId": "405",
+   "assuntoLivre": "",
+   "minutos": 1,
+   "qResolvidas": 8,
+   "qAcertadas": 8,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-09~53",
+   "origem": "tec",
+   "data": "2026-12-09",
+   "mat": "DEV",
+   "topicId": "53",
+   "assuntoLivre": "",
+   "minutos": 8,
+   "qResolvidas": 21,
+   "qAcertadas": 15,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-09~78",
+   "origem": "tec",
+   "data": "2026-12-09",
+   "mat": "DTRIB",
+   "topicId": "78",
+   "assuntoLivre": "",
+   "minutos": 3,
+   "qResolvidas": 3,
+   "qAcertadas": 2,
+   "obs": "reconstruída do TEC (2 assuntos)"
+  },
+  {
+   "uid": "TEC~2026-12-09~90",
+   "origem": "tec",
+   "data": "2026-12-09",
+   "mat": "DTRIB",
+   "topicId": "90",
+   "assuntoLivre": "",
+   "minutos": 3,
+   "qResolvidas": 8,
+   "qAcertadas": 4,
+   "obs": "reconstruída do TEC"
   }
  ]
 };
