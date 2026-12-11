@@ -1,6 +1,6 @@
 // Gerado por 06_Scripts/gerar_sessoes_tec.py - NAO editar a mao.
 window.SESSOES_TEC = {
- "gerado_em": "2026-12-10T08:19:48",
+ "gerado_em": "2026-12-11T08:21:53",
  "fonte": "07_TEC/TEC_Captura/tec_registros_*.json (1 sessão por dia+assunto) + resultado_simulado_*.json (1 sessão por simulado+dia+matéria)",
  "sessoes": [
   {
@@ -10309,6 +10309,138 @@ window.SESSOES_TEC = {
    "minutos": 3,
    "qResolvidas": 8,
    "qAcertadas": 4,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "SIM~DA01~2026-12-10~DADM",
+   "origem": "simulado",
+   "data": "2026-12-10",
+   "mat": "DADM",
+   "topicId": null,
+   "assuntoLivre": "Simulado DA01 — DADM",
+   "minutos": 2,
+   "qResolvidas": 10,
+   "qAcertadas": 7,
+   "obs": "Simulado DA01 (Q1-10) cronometrado"
+  },
+  {
+   "uid": "SIM~RD06~2026-12-10~RD",
+   "origem": "simulado",
+   "data": "2026-12-10",
+   "mat": "RD",
+   "topicId": null,
+   "assuntoLivre": "Simulado RD06 — RD",
+   "minutos": 13,
+   "qResolvidas": 22,
+   "qAcertadas": 17,
+   "obs": "Simulado RD06 (Q1-22) cronometrado"
+  },
+  {
+   "uid": "TEC~2026-12-10~111",
+   "origem": "tec",
+   "data": "2026-12-10",
+   "mat": "ECON",
+   "topicId": "111",
+   "assuntoLivre": "",
+   "minutos": 2,
+   "qResolvidas": 4,
+   "qAcertadas": 3,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-10~258",
+   "origem": "tec",
+   "data": "2026-12-10",
+   "mat": "FINPUB",
+   "topicId": "258",
+   "assuntoLivre": "",
+   "minutos": 2,
+   "qResolvidas": 5,
+   "qAcertadas": 4,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-10~356",
+   "origem": "tec",
+   "data": "2026-12-10",
+   "mat": "DCON",
+   "topicId": "356",
+   "assuntoLivre": "",
+   "minutos": 2,
+   "qResolvidas": 7,
+   "qAcertadas": 4,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-10~396",
+   "origem": "tec",
+   "data": "2026-12-10",
+   "mat": "DADM",
+   "topicId": "396",
+   "assuntoLivre": "",
+   "minutos": 2,
+   "qResolvidas": 8,
+   "qAcertadas": 7,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-10~418",
+   "origem": "tec",
+   "data": "2026-12-10",
+   "mat": "DADM",
+   "topicId": "418",
+   "assuntoLivre": "",
+   "minutos": 1,
+   "qResolvidas": 6,
+   "qAcertadas": 6,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-10~453",
+   "origem": "tec",
+   "data": "2026-12-10",
+   "mat": "MATFIN",
+   "topicId": "453",
+   "assuntoLivre": "",
+   "minutos": 16,
+   "qResolvidas": 10,
+   "qAcertadas": 10,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-10~477",
+   "origem": "tec",
+   "data": "2026-12-10",
+   "mat": "DADM",
+   "topicId": "477",
+   "assuntoLivre": "",
+   "minutos": 1,
+   "qResolvidas": 5,
+   "qAcertadas": 5,
+   "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "TEC~2026-12-10~57",
+   "origem": "tec",
+   "data": "2026-12-10",
+   "mat": "DEV",
+   "topicId": "57",
+   "assuntoLivre": "",
+   "minutos": 6,
+   "qResolvidas": 12,
+   "qAcertadas": 6,
+   "obs": "reconstruída do TEC (2 assuntos)"
+  },
+  {
+   "uid": "TEC~2026-12-10~97",
+   "origem": "tec",
+   "data": "2026-12-10",
+   "mat": "ECON",
+   "topicId": "97",
+   "assuntoLivre": "",
+   "minutos": 3,
+   "qResolvidas": 7,
+   "qAcertadas": 6,
    "obs": "reconstruída do TEC"
   }
  ]
