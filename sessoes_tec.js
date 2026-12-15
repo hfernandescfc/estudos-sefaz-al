@@ -1,6 +1,6 @@
 // Gerado por 06_Scripts/gerar_sessoes_tec.py - NAO editar a mao.
 window.SESSOES_TEC = {
- "gerado_em": "2026-12-14T08:23:23",
+ "gerado_em": "2026-12-15T08:24:03",
  "fonte": "07_TEC/TEC_Captura/tec_registros_*.json (1 sessão por dia+assunto) + resultado_simulado_*.json (1 sessão por simulado+dia+matéria)",
  "sessoes": [
   {
@@ -10550,6 +10550,18 @@ window.SESSOES_TEC = {
    "qResolvidas": 9,
    "qAcertadas": 8,
    "obs": "reconstruída do TEC"
+  },
+  {
+   "uid": "SIM~RD08~2026-12-14~RD",
+   "origem": "simulado",
+   "data": "2026-12-14",
+   "mat": "RD",
+   "topicId": null,
+   "assuntoLivre": "Simulado RD08 — RD",
+   "minutos": 6,
+   "qResolvidas": 19,
+   "qAcertadas": 17,
+   "obs": "Simulado RD08 (Q1-19) cronometrado"
   }
  ]
 };
