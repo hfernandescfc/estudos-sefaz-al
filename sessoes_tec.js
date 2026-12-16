@@ -1,6 +1,6 @@
 // Gerado por 06_Scripts/gerar_sessoes_tec.py - NAO editar a mao.
 window.SESSOES_TEC = {
- "gerado_em": "2026-12-15T08:24:03",
+ "gerado_em": "2026-12-16T08:07:24",
  "fonte": "07_TEC/TEC_Captura/tec_registros_*.json (1 sessão por dia+assunto) + resultado_simulado_*.json (1 sessão por simulado+dia+matéria)",
  "sessoes": [
   {
@@ -10562,6 +10562,42 @@ window.SESSOES_TEC = {
    "qResolvidas": 19,
    "qAcertadas": 17,
    "obs": "Simulado RD08 (Q1-19) cronometrado"
+  },
+  {
+   "uid": "SIM~RD09~2026-12-15~RD",
+   "origem": "simulado",
+   "data": "2026-12-15",
+   "mat": "RD",
+   "topicId": null,
+   "assuntoLivre": "Simulado RD09 — RD",
+   "minutos": 11,
+   "qResolvidas": 31,
+   "qAcertadas": 27,
+   "obs": "Simulado RD09 (Q1-31) cronometrado"
+  },
+  {
+   "uid": "SIM~RE05A~2026-12-15~RD",
+   "origem": "simulado",
+   "data": "2026-12-15",
+   "mat": "RD",
+   "topicId": null,
+   "assuntoLivre": "Simulado RE05A — RD",
+   "minutos": 3,
+   "qResolvidas": 14,
+   "qAcertadas": 13,
+   "obs": "Simulado RE05A (Q1-51) cronometrado"
+  },
+  {
+   "uid": "SIM~RE05A~2026-12-15~RT",
+   "origem": "simulado",
+   "data": "2026-12-15",
+   "mat": "RT",
+   "topicId": null,
+   "assuntoLivre": "Simulado RE05A — RT",
+   "minutos": 12,
+   "qResolvidas": 37,
+   "qAcertadas": 27,
+   "obs": "Simulado RE05A (Q1-51) cronometrado"
   }
  ]
 };
