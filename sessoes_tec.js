@@ -1,6 +1,6 @@
 // Gerado por 06_Scripts/gerar_sessoes_tec.py - NAO editar a mao.
 window.SESSOES_TEC = {
- "gerado_em": "2026-12-17T08:45:45",
+ "gerado_em": "2026-12-18T08:24:37",
  "fonte": "07_TEC/TEC_Captura/tec_registros_*.json (1 sessão por dia+assunto) + resultado_simulado_*.json (1 sessão por simulado+dia+matéria)",
  "sessoes": [
   {
@@ -10622,6 +10622,78 @@ window.SESSOES_TEC = {
    "qResolvidas": 47,
    "qAcertadas": 40,
    "obs": "Simulado RE05B (Q1-44) cronometrado"
+  },
+  {
+   "uid": "SIM~AL27~2026-12-17~LEGAL",
+   "origem": "simulado",
+   "data": "2026-12-17",
+   "mat": "LEGAL",
+   "topicId": null,
+   "assuntoLivre": "Simulado AL27 — LEGAL",
+   "minutos": 7,
+   "qResolvidas": 17,
+   "qAcertadas": 12,
+   "obs": "Simulado AL27 (Q1-17) cronometrado"
+  },
+  {
+   "uid": "SIM~RD11~2026-12-17~RD",
+   "origem": "simulado",
+   "data": "2026-12-17",
+   "mat": "RD",
+   "topicId": null,
+   "assuntoLivre": "Simulado RD11 — RD",
+   "minutos": 11,
+   "qResolvidas": 26,
+   "qAcertadas": 21,
+   "obs": "Simulado RD11 (Q1-26) cronometrado"
+  },
+  {
+   "uid": "SIM~RE05C~2026-12-17~AUDFIS",
+   "origem": "simulado",
+   "data": "2026-12-17",
+   "mat": "AUDFIS",
+   "topicId": null,
+   "assuntoLivre": "Simulado RE05C — AUDFIS",
+   "minutos": 16,
+   "qResolvidas": 28,
+   "qAcertadas": 21,
+   "obs": "Simulado RE05C (Q1-54) cronometrado"
+  },
+  {
+   "uid": "SIM~RE05C~2026-12-17~AudFis",
+   "origem": "simulado",
+   "data": "2026-12-17",
+   "mat": "AudFis",
+   "topicId": null,
+   "assuntoLivre": "Simulado RE05C — AudFis",
+   "minutos": 1,
+   "qResolvidas": 1,
+   "qAcertadas": 1,
+   "obs": "Simulado RE05C (Q1-54) cronometrado"
+  },
+  {
+   "uid": "SIM~RE05C~2026-12-17~LEGAL",
+   "origem": "simulado",
+   "data": "2026-12-17",
+   "mat": "LEGAL",
+   "topicId": null,
+   "assuntoLivre": "Simulado RE05C — LEGAL",
+   "minutos": 9,
+   "qResolvidas": 25,
+   "qAcertadas": 21,
+   "obs": "Simulado RE05C (Q1-54) cronometrado"
+  },
+  {
+   "uid": "TEC~2026-12-17~466",
+   "origem": "tec",
+   "data": "2026-12-17",
+   "mat": "MATFIN",
+   "topicId": "466",
+   "assuntoLivre": "",
+   "minutos": 2,
+   "qResolvidas": 1,
+   "qAcertadas": 1,
+   "obs": "reconstruída do TEC"
   }
  ]
 };
